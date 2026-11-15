@@ -1,0 +1,2225 @@
+{
+  "format": 1,
+  "theme": "theme-wellness",
+  "store": {
+    "name": "Ebbwell Bathhouse & Spa",
+    "tagline": "Slow treatments and quiet water by the harbor",
+    "currency": "USD",
+    "locale": "en-US",
+    "email": "hello@ebbwell.example",
+    "phone": "(207) 555-0164",
+    "address": {
+      "address1": "18 Breakwater Road",
+      "city": "Port Alder",
+      "state": "ME",
+      "zip": "04555",
+      "country": "US"
+    },
+    "ship_to": [
+      "US",
+      "CA"
+    ],
+    "voice": "Calm, warm and plain-spoken. Short sentences and sensory detail; no hype, no wellness jargon, no promises of cures. We invite rather than sell, and say 'you' more than 'we'.",
+    "policies": {
+      "refund": "<p><strong>Treatments.</strong> Change or cancel up to 24 hours before your appointment at no charge. Within 24 hours we charge half the treatment price, and a missed appointment is charged in full.</p><p><strong>Packages and series.</strong> Use them within 12 months of purchase. Unused sessions can be passed to a friend; they are not refunded.</p><p><strong>Memberships.</strong> Cancel any time after the first three months; the cancellation takes effect at the end of that billing month.</p><p><strong>Gift cards.</strong> Gift cards never expire and are not refundable.</p><p><strong>Shop.</strong> Return unopened products within 30 days for a full refund. Opened skincare that doesn't suit you can be exchanged within 14 days.</p>",
+      "shipping": "<p>We ship shop orders to the United States and Canada. Orders leave our studio within two working days, wrapped in recycled paper with no plastic.</p><p>Standard shipping in the US is $8, and free on orders over $75. Shipping to Canada is $18. Duties for Canadian orders are included in the price.</p><p>Gift cards are sent by email and arrive within minutes.</p>",
+      "privacy": "<p>We keep only what we need to book your treatments and send your orders: your name, contact details, appointment history and any health notes you share with us.</p><p>Health notes are seen only by your practitioner and kept for seven years, as licensed therapists must. We never sell or share your information for marketing.</p><p>You can ask to see, correct or delete your information at any time by writing to hello@ebbwell.example.</p>",
+      "terms": "<p>By booking a treatment or ordering from our shop, you agree to these terms.</p><p>Please arrive ten minutes before your appointment. If you arrive late, we will give you as much of your treatment as the time allows, at the full price.</p><p>Tell us about pregnancy, injuries, allergies or medical conditions when you book. We may adapt or decline a treatment for your safety. Our treatments are for relaxation and wellbeing and are not medical care.</p><p>The bathhouse is for guests aged 18 and over. Prices include tax.</p>"
+    }
+  },
+  "art_direction": "Calm, restorative spa photography with a quiet editorial feel. Soft natural daylight from a window, gentle and diffused, low contrast, no harsh shadows. Palette: warm stone and linen white, pale sea-glass green, deep green-grey, with small touches of warm clay and natural oak. Materials: lime plaster walls, washed linen, smooth river stone, pale oak, matte stoneware, frosted and amber glass, eucalyptus and dried grasses. Uncluttered compositions with generous negative space; a 50mm lens look with shallow depth of field; eye level for rooms, gentle top-down or 30-degree angle for objects; a fine film grain. Real-photo style. Avoid: any text, letters, numbers, logos, labels or watermarks (bottles, jars and boxes are blank or carry only a plain abstract shape); neon or saturated colour; candles-orchid-and-stacked-stones clichés; lotus flowers and religious statues; glossy plastic; visible faces except in practitioner portraits.",
+  "attributes": [
+    {
+      "id": "duration",
+      "name": "Duration",
+      "type": "text",
+      "visible": true,
+      "filterable": false,
+      "values": []
+    }
+  ],
+  "categories": [
+    {
+      "slug": "treatments",
+      "name": "Treatments",
+      "description": "Massage, facials, body treatments and the bathhouse, each one given time. Every treatment starts with a few minutes on how you feel today.",
+      "parent": null,
+      "image": {
+        "prompt": "A calm treatment room seen through an arched plaster doorway: a made massage table with washed linen sheets and a folded oat-coloured blanket, a stoneware bowl, soft window light. Composed with the doorway centred so it works when cropped to a tall arch.",
+        "alt": "A made massage table with linen sheets and an oat blanket, seen through an arched doorway",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "massage",
+      "name": "Massage",
+      "description": "From long, flowing strokes to focused deep work. You set the pressure, and you can change it at any time.",
+      "parent": "treatments",
+      "image": {
+        "prompt": "Close view of a massage table edge with a stack of folded linen towels, a small amber glass bottle without a label and a sprig of eucalyptus on a pale oak stool, morning light.",
+        "alt": "Folded linen towels, a small bottle of oil and a sprig of eucalyptus beside the massage table",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "facials",
+      "name": "Facials",
+      "description": "Unhurried facials shaped around your skin on the day, with simple, gentle products and plenty of warm towels.",
+      "parent": "treatments",
+      "image": {
+        "prompt": "A facial treatment area: a reclined bed with a rolled towel, a small ceramic dish of cream, cotton rounds and a jade roller on a linen-covered tray, soft lamp light against pale green plaster.",
+        "alt": "The facial bed with a rolled towel, and a dish of cream and a jade roller on a linen tray",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "body",
+      "name": "Body",
+      "description": "Salt polishes, warm wraps and foot rituals that leave skin soft and the mind quiet.",
+      "parent": "treatments",
+      "image": {
+        "prompt": "A wet room for body treatments: a smooth stone bench, a wooden bucket of coarse salt, folded linen wraps and a rain shower head over pale limestone, soft daylight.",
+        "alt": "The wet room: a smooth stone bench, a bucket of coarse salt and folded linen wraps",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "bathhouse",
+      "name": "Bathhouse",
+      "description": "Heat, cold and rest: a cedar sauna, a eucalyptus steam room, a cold plunge and a quiet lounge with tea.",
+      "parent": "treatments",
+      "image": {
+        "prompt": "A quiet bathhouse: a still cold-plunge pool with stone steps beside an open cedar sauna door, a faint mist, calm daylight from a high window.",
+        "alt": "The cold plunge pool beside the open cedar sauna door, a little mist in the air",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "enhancements",
+      "name": "Enhancements",
+      "description": "Small additions to any treatment, from warm stones to a scalp ritual.",
+      "parent": "treatments",
+      "image": {
+        "prompt": "A row of three small stoneware bowls on linen: smooth dark basalt stones, a little golden oil, dried lavender, top-down view.",
+        "alt": "Three small stoneware bowls holding basalt stones, golden oil and dried lavender",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "packages",
+      "name": "Packages and series",
+      "description": "Named days and courses of treatments, at a gentler price than booking one at a time.",
+      "parent": null,
+      "image": {
+        "prompt": "A relaxation lounge with two linen daybeds facing a tall window, a low oak table with a teapot and two cups, folded robes, soft late-morning light.",
+        "alt": "Two linen daybeds facing a tall window, with tea and folded robes on a low oak table",
+        "size": "1024x1024"
+      }
+    },
+    {
+      "slug": "shop",
+      "name": "Shop",
+      "description": "The oils, salts and linens from our treatment rooms, to take home.",
+      "parent": null,
+      "image": {
+        "prompt": "An oak shelf holding blank amber glass bottles, matte stoneware jars, a rolled waffle towel and a small dish of bath salts against a pale plaster wall, even daylight.",
+        "alt": "Amber bottles, stoneware jars, a waffle towel and a dish of bath salts on an oak shelf",
+        "size": "1024x1024"
+      }
+    }
+  ],
+  "products": [
+    {
+      "slug": "signature-massage",
+      "name": "Signature Massage",
+      "description_html": "<p>Long, flowing strokes with warm oil, from your scalp to your feet, at the pressure you choose.</p><h3>What to expect</h3><p>We begin with a few minutes on how you feel and where you hold tension, then work slowly in a warm, quiet room. Afterwards, tea in the lounge for as long as you like.</p><h3>Good to know</h3><ul><li>Light, medium or firm pressure; change it at any time.</li><li>The 120-minute treatment includes a scalp ritual.</li></ul>",
+      "price": 125,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "massage"
+      ],
+      "tags": [
+        "massage",
+        "signature"
+      ],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Duration",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "60 min",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "90 min",
+              "price": 45,
+              "color": null
+            },
+            {
+              "name": "120 min",
+              "price": 90,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "warm-stones",
+        "scalp-ritual"
+      ],
+      "cross_sells": [
+        {
+          "product": "calming-body-oil",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A massage room prepared for a guest: a made table with washed linen and a folded oat blanket, a stoneware bowl of warm oil and a eucalyptus sprig on an oak stool, linen curtains glowing with daylight.",
+          "alt": "A quiet massage room with a made table",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A therapist's hands pouring warm golden oil into a cupped palm over a linen-draped massage table, hands and forearms only, sleeves in sage linen.",
+          "alt": "Warm oil poured into a therapist's hands",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "deep-tissue-massage",
+      "name": "Deep Tissue Massage",
+      "description_html": "<p>Firm, focused work on the shoulders, back and hips, for muscles that carry the most strain.</p><h3>What to expect</h3><p>Slow, deep pressure along the muscle, with breaks to let it settle. You may feel tender the next day; drink water and rest.</p><h3>Good to know</h3><ul><li>Not suitable in the first trimester of pregnancy.</li><li>Tell us about recent injuries when you book.</li></ul>",
+      "price": 140,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "massage"
+      ],
+      "tags": [
+        "massage"
+      ],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Duration",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "60 min",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "90 min",
+              "price": 50,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "warm-stones"
+      ],
+      "cross_sells": [
+        {
+          "product": "mineral-bath-soak",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A quiet treatment room set for a deep tissue massage: a massage table dressed in crisp white linen, a folded towel, a small amber bottle of oil and a stone bowl on a wooden stool, warm side light through a linen blind, no people.",
+          "alt": "A treatment room set for deep tissue massage",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "prenatal-massage",
+      "name": "Prenatal Massage",
+      "description_html": "<p>Side-lying support and gentle, nurturing pressure for the second and third trimesters.</p><h3>What to expect</h3><p>You rest on your side with soft bolsters under your belly, knees and arms, so you can relax completely. We focus on the lower back, hips, legs and feet.</p><h3>Good to know</h3><ul><li>From 14 weeks of pregnancy.</li><li>If your pregnancy is high risk, please bring a note from your midwife or doctor.</li></ul>",
+      "price": 130,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "massage"
+      ],
+      "tags": [
+        "massage",
+        "pregnancy"
+      ],
+      "attributes": {
+        "duration": "60 min"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "hand-ritual"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A massage table set for a side-lying prenatal massage: soft linen bolsters and pillows arranged for support, a folded blanket, gentle window light in a pale green room.",
+          "alt": "A massage table set with pregnancy bolsters",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "couples-massage",
+      "name": "Couples Massage",
+      "description_html": "<p>Side by side in our double room, with two therapists and the same unhurried pace.</p><h3>What to expect</h3><p>Each of you chooses your own pressure and focus. Afterwards, the lounge is yours for tea and quiet.</p>",
+      "price": 260,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "massage"
+      ],
+      "tags": [
+        "massage",
+        "couples"
+      ],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Duration",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "60 min",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "90 min",
+              "price": 90,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "warm-stones"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Two made massage tables side by side in a calm double treatment room, two folded waffle robes on a bench, a small tea tray, soft daylight through linen.",
+          "alt": "A double room with two massage tables",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "restorative-facial",
+      "name": "Restorative Facial",
+      "description_html": "<p>Double cleanse, steam, a slow lymphatic massage and a calming mask, for skin that looks rested.</p><h3>What to expect</h3><p>We look at your skin on the day and adjust each step. The 80-minute facial adds a hand and arm massage and a longer mask.</p><h3>Good to know</h3><ul><li>Avoid retinoids for two days before.</li><li>Come without make-up if you can.</li></ul>",
+      "price": 120,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "facials"
+      ],
+      "tags": [
+        "facial",
+        "signature"
+      ],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Duration",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "50 min",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "80 min",
+              "price": 45,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "scalp-ritual",
+        "hand-ritual"
+      ],
+      "cross_sells": [
+        {
+          "product": "gua-sha-stone",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Facial tools laid out on a linen tray: two small frosted glass dropper bottles without labels, cotton rounds, a jade roller and a folded warm towel, gentle top-down light.",
+          "alt": "Facial tools on a linen tray",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A wisp of steam rising from a stoneware bowl of warm water beside a rolled white towel and a sprig of chamomile, soft side light.",
+          "alt": "Warm water and towels for a facial",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "brightening-facial",
+      "name": "Brightening Facial",
+      "description_html": "<p>Gentle fruit enzymes and a cool jade massage for skin that looks clear and awake. On offer this autumn.</p><h3>What to expect</h3><p>A light enzyme peel, a cooling massage and a vitamin-rich mask. No redness afterwards, so you can go straight back to your day.</p>",
+      "price": 135,
+      "sale_price": 115,
+      "categories": [
+        "treatments",
+        "facials"
+      ],
+      "tags": [
+        "facial",
+        "offer"
+      ],
+      "attributes": {
+        "duration": "60 min"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "hand-ritual"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A small glass jar of pale green gel beside a halved yuzu and a jade roller on smooth pale stone, soft daylight.",
+          "alt": "Brightening gel, yuzu and a jade roller",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "calm-skin-facial",
+      "name": "Calm Skin Facial",
+      "description_html": "<p>For sensitive, reactive skin: oat, chamomile, cool compresses and nothing fragranced.</p><h3>What to expect</h3><p>Very gentle products, cool cloths and a slow, soothing massage. We patch test anything new first.</p>",
+      "price": 130,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "facials"
+      ],
+      "tags": [
+        "facial",
+        "sensitive"
+      ],
+      "attributes": {
+        "duration": "60 min"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "scalp-ritual"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Rolled oats in a matte ceramic dish, dried chamomile flowers and a blank amber bottle on washed linen, top-down, soft light.",
+          "alt": "Oat and chamomile on linen",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "salt-glow",
+      "name": "Salt Glow",
+      "description_html": "<p>A warm mineral salt polish from shoulders to feet, finished with our calming body oil.</p><h3>Good to know</h3><ul><li>Avoid shaving on the day of your treatment.</li></ul>",
+      "price": 95,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "body"
+      ],
+      "tags": [
+        "body"
+      ],
+      "attributes": {
+        "duration": "45 min"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "scalp-ritual"
+      ],
+      "cross_sells": [
+        {
+          "product": "calming-body-oil",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Coarse pale mineral salt in a stoneware bowl with a small oak scoop and a sprig of rosemary on a limestone ledge, soft daylight.",
+          "alt": "Mineral salt in a stoneware bowl",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "seaweed-wrap",
+      "name": "Seaweed Wrap",
+      "description_html": "<p>A warm seaweed wrap that leaves skin soft, while your scalp is massaged.</p><h3>What to expect</h3><p>A light polish, then a mineral-rich seaweed mask and a warm linen cocoon for twenty minutes, then a rinse and a body oil.</p>",
+      "price": 150,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "body"
+      ],
+      "tags": [
+        "body"
+      ],
+      "attributes": {
+        "duration": "75 min"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Dark green seaweed paste in a wide stoneware bowl beside folded linen wraps and a single kelp frond on pale stone, soft side light.",
+          "alt": "Seaweed paste and linen wraps",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "foot-ritual",
+      "name": "Foot Ritual",
+      "description_html": "<p>A warm soak, a salt scrub and reflexology, for feet that carry you all week.</p>",
+      "price": 85,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "body"
+      ],
+      "tags": [
+        "body"
+      ],
+      "attributes": {
+        "duration": "45 min"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [
+        "hand-ritual"
+      ],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A copper foot basin of warm water with a few smooth river stones and floating rosemary on a pale oak floor, a folded towel beside it.",
+          "alt": "A copper foot basin with stones",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "bathhouse-circuit",
+      "name": "Bathhouse Circuit",
+      "description_html": "<p>Two hours of heat, cold and rest: cedar sauna, eucalyptus steam room, cold plunge and the quiet lounge.</p><h3>What to expect</h3><p>Towels, robes and slippers are ready for you. Move between heat and cold at your own pace, then rest with tea. Phones stay in the lockers.</p><h3>Good to know</h3><ul><li>For guests aged 18 and over.</li><li>Weekends are busier; weekday mornings are the quietest.</li></ul>",
+      "price": 45,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "bathhouse"
+      ],
+      "tags": [
+        "bathhouse"
+      ],
+      "attributes": {
+        "duration": "2 hours"
+      },
+      "options": [
+        {
+          "name": "Day",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "Weekday",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "Weekend",
+              "price": 10,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A quiet cedar sauna with tiered pale wooden benches, a wooden bucket and ladle, warm light through a small window, empty and calm.",
+          "alt": "A cedar sauna with wooden benches",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A still cold-plunge pool with smooth stone steps, cool daylight on the water, a folded towel on a stone ledge.",
+          "alt": "A cold plunge pool with stone steps",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "private-sauna",
+      "name": "Private Sauna",
+      "description_html": "<p>The small cedar sauna to yourselves for an hour, with a cold shower and tea.</p>",
+      "price": 70,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "bathhouse"
+      ],
+      "tags": [
+        "bathhouse"
+      ],
+      "attributes": {
+        "duration": "60 min"
+      },
+      "options": [
+        {
+          "name": "Guests",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "1–2 guests",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "3–4 guests",
+              "price": 40,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A small private cedar sauna with two folded white towels and a glass carafe of water on the bench, soft warm light.",
+          "alt": "A small private sauna with towels",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "warm-stones",
+      "name": "Warm Stones",
+      "description_html": "<p>Smooth basalt stones, warmed and worked along the back. Add them to any massage.</p>",
+      "price": 25,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "enhancements"
+      ],
+      "tags": [
+        "enhancement"
+      ],
+      "attributes": {
+        "duration": "15 min"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A row of smooth dark basalt stones warming in a shallow tray of water, top-down, gentle light.",
+          "alt": "Basalt stones warming in water",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "scalp-ritual",
+      "name": "Scalp Ritual",
+      "description_html": "<p>Warm oil and a slow scalp massage, added to any treatment.</p>",
+      "price": 30,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "enhancements"
+      ],
+      "tags": [
+        "enhancement"
+      ],
+      "attributes": {
+        "duration": "15 min"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A wooden wide-tooth comb, a small dish of golden oil and a rolled towel on linen, soft top-down light.",
+          "alt": "Comb, oil and a rolled towel",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "hand-ritual",
+      "name": "Warm Hand Ritual",
+      "description_html": "<p>A warm mitt and a slow hand and arm massage while your mask sets.</p>",
+      "price": 20,
+      "sale_price": null,
+      "categories": [
+        "treatments",
+        "enhancements"
+      ],
+      "tags": [
+        "enhancement"
+      ],
+      "attributes": {
+        "duration": "10 min"
+      },
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Two relaxed hands resting on a folded warm towel on a treatment bed, a little balm on the fingertips, hands only, soft light.",
+          "alt": "Hands resting on a warm towel",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "essential-membership",
+      "name": "Essential Membership",
+      "description_html": "<p>One treatment a month, at a member's price.</p><ul><li>One 60-minute massage or facial each month</li><li>10% off further treatments and the shop</li><li>Unused visits carry over for 60 days</li></ul><p>A three-month minimum, then cancel any time.</p>",
+      "price": 99,
+      "sale_price": null,
+      "categories": [],
+      "tags": [
+        "membership"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [
+        {
+          "name": "Monthly",
+          "interval": "monthly",
+          "interval_count": 1,
+          "price": 99,
+          "trial_days": 0
+        }
+      ],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [],
+      "theme_template": null,
+      "subscription_only": true
+    },
+    {
+      "slug": "restore-membership",
+      "name": "Restore Membership",
+      "description_html": "<p>For a regular rhythm of care.</p><ul><li>Two 60-minute treatments each month</li><li>Weekday bathhouse circuits included</li><li>15% off further treatments and the shop</li><li>One guest pass each quarter</li></ul><p>Pay monthly, or yearly for two months free.</p>",
+      "price": 179,
+      "sale_price": null,
+      "categories": [],
+      "tags": [
+        "membership"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [
+        {
+          "name": "Monthly",
+          "interval": "monthly",
+          "interval_count": 1,
+          "price": 179,
+          "trial_days": 0
+        },
+        {
+          "name": "Yearly",
+          "interval": "yearly",
+          "interval_count": 1,
+          "price": 1790,
+          "trial_days": 0
+        }
+      ],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [],
+      "theme_template": null,
+      "subscription_only": true
+    },
+    {
+      "slug": "bathhouse-membership",
+      "name": "Bathhouse Membership",
+      "description_html": "<p>Unlimited heat, cold and rest.</p><ul><li>Unlimited bathhouse circuits, any day</li><li>Bring a guest on Sundays for $20</li><li>10% off body treatments</li></ul><p>Your first week is free.</p>",
+      "price": 89,
+      "sale_price": null,
+      "categories": [],
+      "tags": [
+        "membership"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [
+        {
+          "name": "Monthly",
+          "interval": "monthly",
+          "interval_count": 1,
+          "price": 89,
+          "trial_days": 7
+        }
+      ],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [],
+      "theme_template": null,
+      "subscription_only": true
+    },
+    {
+      "slug": "massage-series",
+      "name": "Massage Series",
+      "description_html": "<p>A course of massages to use within twelve months, for you or to share.</p><ul><li>Any 60-minute massage</li><li>Share sessions with one other person</li><li>Book each visit when it suits you</li></ul>",
+      "price": 345,
+      "sale_price": null,
+      "categories": [
+        "packages"
+      ],
+      "tags": [
+        "package",
+        "series"
+      ],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Sessions",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "3 sessions",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "6 sessions",
+              "price": 315,
+              "color": null
+            },
+            {
+              "name": "10 sessions",
+              "price": 705,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Three folded linen towels tied with plain cotton string beside a sprig of eucalyptus on a pale oak bench, soft daylight, no tags.",
+          "alt": "Three folded towels tied with string",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "quiet-day",
+      "name": "A Quiet Day",
+      "description_html": "<p>A whole day to yourself, at a gentler price this season.</p><ul><li>Signature Massage, 90 minutes</li><li>Restorative Facial, 50 minutes</li><li>Bathhouse circuit and lunch in the lounge</li></ul>",
+      "price": 340,
+      "sale_price": 295,
+      "categories": [
+        "packages"
+      ],
+      "tags": [
+        "package",
+        "offer"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "signature-massage",
+          "quantity": 1
+        },
+        {
+          "product": "restorative-facial",
+          "quantity": 1
+        },
+        {
+          "product": "bathhouse-circuit",
+          "quantity": 1
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A linen daybed by a tall window with a folded waffle robe, a tray with a stoneware teapot and a cup, a bowl of pears, calm morning light.",
+          "alt": "A daybed with tea by the window",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A simple lunch on a stoneware plate in a quiet lounge: grain salad, sliced pear, a glass of water, linen napkin, soft light.",
+          "alt": "A light lunch in the lounge",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "couples-retreat",
+      "name": "Couples Retreat",
+      "description_html": "<p>An afternoon for two.</p><ul><li>Couples Massage, 90 minutes</li><li>Private sauna for two, 60 minutes</li><li>Tea and a cheese board in the lounge</li></ul>",
+      "price": 420,
+      "sale_price": null,
+      "categories": [
+        "packages"
+      ],
+      "tags": [
+        "package",
+        "couples"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [
+        {
+          "product": "couples-massage",
+          "quantity": 1
+        },
+        {
+          "product": "private-sauna",
+          "quantity": 1
+        }
+      ],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "Two waffle robes hanging side by side on oak pegs above two pairs of linen slippers, against pale plaster, soft daylight.",
+          "alt": "Two robes on oak pegs",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "gift-card",
+      "name": "Ebbwell Gift Card",
+      "description_html": "<p>For any treatment, membership or shop order. Sent by email in minutes, to print or forward, and it never expires.</p>",
+      "price": 50,
+      "sale_price": null,
+      "categories": [],
+      "tags": [
+        "gift"
+      ],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Amount",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "$50",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "$100",
+              "price": 50,
+              "color": null
+            },
+            {
+              "name": "$150",
+              "price": 100,
+              "color": null
+            },
+            {
+              "name": "$250",
+              "price": 200,
+              "color": null
+            },
+            {
+              "name": "$500",
+              "price": 450,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": false,
+        "level": null,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A plain textured envelope in natural paper tied with a sea-green cotton ribbon, a sprig of dried grass tucked under the bow, on smooth pale stone; no writing anywhere.",
+          "alt": "A gift envelope tied with green ribbon",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": "gift-card",
+      "type": "giftcard"
+    },
+    {
+      "slug": "calming-body-oil",
+      "name": "Calming Body Oil",
+      "description_html": "<p>The oil from our treatment rooms: sunflower and jojoba with lavender, vetiver and a little cedar.</p><h3>How to use</h3><p>Warm a few drops between your palms and press into damp skin after a bath or shower.</p><h3>Ingredients</h3><p>Sunflower seed oil, jojoba seed oil, lavender oil, vetiver root oil, cedarwood oil, vitamin E.</p>",
+      "price": 38,
+      "sale_price": null,
+      "categories": [
+        "shop"
+      ],
+      "tags": [
+        "shop",
+        "bestseller"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 24,
+        "status": "in_stock"
+      },
+      "subscription_plans": [
+        {
+          "name": "Every 2 months",
+          "interval": "monthly",
+          "interval_count": 2,
+          "price": 34,
+          "trial_days": 0
+        }
+      ],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "mineral-bath-soak",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "A blank amber glass bottle with a dropper cap on a smooth pale stone, a single drop of oil beside it, dried lavender, soft top light.",
+          "alt": "Calming body oil in an amber bottle",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "Golden oil pooled in a cupped hand above a linen towel, hand only, soft warm light.",
+          "alt": "Body oil in a cupped hand",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "mineral-bath-soak",
+      "name": "Mineral Bath Soak",
+      "description_html": "<p>Magnesium flakes and sea salt with eucalyptus, for a long, warm bath.</p><h3>How to use</h3><p>Stir two handfuls into a warm bath and soak for twenty minutes.</p><h3>Ingredients</h3><p>Magnesium chloride flakes, sea salt, eucalyptus oil, rosemary oil.</p>",
+      "price": 28,
+      "sale_price": null,
+      "categories": [
+        "shop"
+      ],
+      "tags": [
+        "shop"
+      ],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "250 g",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "500 g",
+              "price": 18,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 40,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [
+        {
+          "product": "hinoki-candle",
+          "discount_percent": null
+        }
+      ],
+      "images": [
+        {
+          "prompt": "Pale mineral bath flakes in an open matte stoneware jar without a label, a small oak spoon resting on top, eucalyptus leaves, soft daylight.",
+          "alt": "Mineral bath soak in a stoneware jar",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "hinoki-candle",
+      "name": "Hinoki Candle",
+      "description_html": "<p>Japanese cypress, cedar and a little citrus, poured into a matte stoneware vessel you can keep. This winter's batch has sold out.</p><h3>Good to know</h3><ul><li>About 50 hours of burning.</li><li>Trim the wick before each use.</li></ul>",
+      "price": 42,
+      "sale_price": null,
+      "categories": [
+        "shop"
+      ],
+      "tags": [
+        "shop",
+        "seasonal"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 0,
+        "status": "out_of_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "An unlit candle in a matte grey-green stoneware vessel with no label, a few pale hinoki wood shavings beside it on oak, soft side light.",
+          "alt": "A candle in a stoneware vessel",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "gua-sha-stone",
+      "name": "Gua Sha Stone",
+      "description_html": "<p>A smooth, cool green aventurine stone for a slow facial massage at home.</p><h3>How to use</h3><p>On clean skin with a few drops of oil, glide the stone outwards and upwards, five times in each area.</p>",
+      "price": 34,
+      "sale_price": null,
+      "categories": [
+        "shop"
+      ],
+      "tags": [
+        "shop"
+      ],
+      "attributes": {},
+      "options": [],
+      "stock": {
+        "tracking": true,
+        "level": 15,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A pale green aventurine gua sha stone resting on folded washed linen, soft top-down daylight.",
+          "alt": "A green gua sha stone on linen",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    },
+    {
+      "slug": "waffle-robe",
+      "name": "Waffle Cotton Robe",
+      "description_html": "<p>The light waffle robe our guests ask about: soft, quick to dry and generous in length.</p><h3>Care</h3><p>Machine wash warm and tumble dry low. It softens with every wash.</p>",
+      "price": 118,
+      "sale_price": null,
+      "categories": [
+        "shop"
+      ],
+      "tags": [
+        "shop"
+      ],
+      "attributes": {},
+      "options": [
+        {
+          "name": "Size",
+          "variant": true,
+          "required": true,
+          "input_type": "select",
+          "values": [
+            {
+              "name": "S/M",
+              "price": 0,
+              "color": null
+            },
+            {
+              "name": "L/XL",
+              "price": 0,
+              "color": null
+            }
+          ]
+        }
+      ],
+      "stock": {
+        "tracking": true,
+        "level": 8,
+        "status": "in_stock"
+      },
+      "subscription_plans": [],
+      "quantity": {
+        "min": 1,
+        "inc": 1
+      },
+      "tiers": [],
+      "bundle_items": [],
+      "up_sells": [],
+      "cross_sells": [],
+      "images": [
+        {
+          "prompt": "A natural white waffle cotton robe hanging from an oak hook on a pale plaster wall, morning light.",
+          "alt": "A waffle robe on an oak hook",
+          "size": "1024x1024"
+        },
+        {
+          "prompt": "A folded waffle robe and a pair of linen slippers on a low oak bench in a calm changing room, soft light.",
+          "alt": "A folded robe and slippers on a bench",
+          "size": "1024x1024"
+        }
+      ],
+      "theme_template": null
+    }
+  ],
+  "pages": [
+    {
+      "slug": "book",
+      "title": "Book a treatment",
+      "template": "book",
+      "content_html": "<p>Choose a treatment and a time below. If you'd rather talk it through, call us on (207) 555-0164 or send a message; we answer the same day.</p><p>New to massage, or not sure which facial suits your skin? Book a 60-minute treatment and tell us when you arrive. Your practitioner will adapt it as you go.</p>"
+    },
+    {
+      "slug": "visit",
+      "title": "Visit us",
+      "template": "visit",
+      "content_html": "<p>We're on Breakwater Road, a two-minute walk from the harbor, in the old net loft with the pale green door. We're open every day; the bathhouse closes an hour before the last treatment.</p>"
+    },
+    {
+      "slug": "team",
+      "title": "Our practitioners",
+      "template": "team",
+      "content_html": "<p>Licensed massage therapists, estheticians and bathhouse hosts who like to take their time. Every one of them still trains with us each month.</p>"
+    },
+    {
+      "slug": "memberships",
+      "title": "Memberships",
+      "template": "memberships",
+      "content_html": "<p>A standing appointment with yourself. Memberships renew monthly or yearly, and you can pause for up to two months a year.</p>"
+    },
+    {
+      "slug": "about",
+      "title": "Our story",
+      "template": null,
+      "content_html": "<p>Ebbwell opened in 2019 in a net loft by the harbor that had stood empty for years. We kept the beams and the big north windows, limewashed the walls, and built a cedar sauna where the nets used to dry.</p><h2>Slow on purpose</h2><p>We book fewer treatments than we could, so nobody is rushed: not you, and not the people looking after you. Every visit starts with a conversation and ends with tea.</p><h2>Simple things, done well</h2><p>Warm rooms, clean linen, plant oils and good hands. We make our body oil and bath salts in small batches in the back room, and you can take them home from the shop.</p>"
+    },
+    {
+      "slug": "faq",
+      "title": "Questions",
+      "template": null,
+      "content_html": "<h2>What should I wear?</h2><p>Whatever is comfortable. We'll give you a robe and slippers, and you undress to your level of comfort; you are always covered except for the area being treated.</p><h2>How early should I arrive?</h2><p>Ten minutes before your appointment, or forty-five if you'd like to use the bathhouse first.</p><h2>Can I change or cancel?</h2><p>Yes, at no charge up to 24 hours before. Within 24 hours we charge half the treatment price.</p><h2>Do you have parking?</h2><p>Yes, free parking behind the building, and the number 4 bus stops at the harbor.</p><h2>Can I give a treatment as a gift?</h2><p>Yes: our gift cards work for any treatment, membership or shop order, are sent by email and never expire.</p>"
+    }
+  ],
+  "blog": {
+    "slug": "journal",
+    "title": "Journal",
+    "posts": [
+      {
+        "slug": "your-first-massage",
+        "title": "What to expect at your first massage",
+        "date": "2026-09-18",
+        "tags": [
+          "massage",
+          "first visit"
+        ],
+        "content_html": "<p>If you have never had a massage, the first few minutes can feel strange. Here is what happens, so you can simply arrive.</p><h2>Before</h2><p>Come ten minutes early and we'll show you around. Your therapist will ask how you feel, where you hold tension and whether anything hurts. There are no wrong answers.</p><h2>During</h2><p>You undress to your level of comfort and lie under a warm sheet; only the area being worked on is uncovered. Say if you'd like more or less pressure, or if the room is too warm. Many people fall asleep.</p><h2>After</h2><p>Take your time getting up. Drink water, have tea in the lounge, and try not to rush back to your day.</p>",
+        "image": {
+          "prompt": "A neatly made massage table in a calm room with a folded robe and slippers on a stool, warm afternoon light through linen curtains.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "hot-cold-rest",
+        "title": "Hot, cold, rest: a beginner's guide to the bathhouse",
+        "date": "2026-10-09",
+        "tags": [
+          "bathhouse"
+        ],
+        "content_html": "<p>A bathhouse circuit is simple: warm up, cool down, rest, and repeat. Three rounds are plenty.</p><h2>Heat</h2><p>Ten to fifteen minutes in the cedar sauna or the steam room. Sit on a lower bench if it's your first time.</p><h2>Cold</h2><p>A cold shower or a short dip in the plunge pool. Breathe out slowly as you go in; thirty seconds is enough.</p><h2>Rest</h2><p>At least as long as the heat. Wrap up, lie back in the lounge and let your heart rate settle. Then go round again.</p>",
+        "image": {
+          "prompt": "A cedar sauna door left slightly open with warm light inside, a stone path leading to a still cold-plunge pool, a folded towel on a bench, calm and empty.",
+          "size": "1536x1024"
+        }
+      },
+      {
+        "slug": "winter-skin",
+        "title": "Five small rituals for winter skin",
+        "date": "2026-11-02",
+        "tags": [
+          "skin",
+          "at home"
+        ],
+        "content_html": "<p>Cold air and central heating are hard on skin. None of these take more than a few minutes.</p><ul><li>Turn the shower down a few degrees; hot water strips oil.</li><li>Press oil into damp skin, not dry.</li><li>Keep a balm by the bed for hands and lips.</li><li>Run a bowl of water near the radiator.</li><li>Once a week, a slow gua sha massage with a few drops of oil.</li></ul><p>And if your skin is red or sore, our Calm Skin Facial is made for exactly that.</p>",
+        "image": {
+          "prompt": "A winter still life on a wool blanket: a stoneware cup of tea, a small unlabelled tin of balm, a green gua sha stone and a sprig of eucalyptus, soft cool window light.",
+          "size": "1536x1024"
+        }
+      }
+    ]
+  },
+  "menus": {
+    "main_menu": [
+      {
+        "name": "Treatments",
+        "type": "category",
+        "value": "treatments",
+        "items": [
+          {
+            "name": "Massage",
+            "type": "category",
+            "value": "massage",
+            "items": []
+          },
+          {
+            "name": "Facials",
+            "type": "category",
+            "value": "facials",
+            "items": []
+          },
+          {
+            "name": "Body",
+            "type": "category",
+            "value": "body",
+            "items": []
+          },
+          {
+            "name": "Bathhouse",
+            "type": "category",
+            "value": "bathhouse",
+            "items": []
+          },
+          {
+            "name": "Enhancements",
+            "type": "category",
+            "value": "enhancements",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Memberships",
+        "type": "page",
+        "value": "memberships",
+        "items": []
+      },
+      {
+        "name": "Packages",
+        "type": "category",
+        "value": "packages",
+        "items": []
+      },
+      {
+        "name": "Gift cards",
+        "type": "product",
+        "value": "gift-card",
+        "items": []
+      },
+      {
+        "name": "Shop",
+        "type": "category",
+        "value": "shop",
+        "items": []
+      },
+      {
+        "name": "Team",
+        "type": "page",
+        "value": "team",
+        "items": []
+      },
+      {
+        "name": "Visit",
+        "type": "page",
+        "value": "visit",
+        "items": []
+      }
+    ],
+    "footer_menu": [
+      {
+        "name": "Visit",
+        "type": "heading",
+        "items": [
+          {
+            "name": "Book a treatment",
+            "type": "page",
+            "value": "book",
+            "items": []
+          },
+          {
+            "name": "Find us",
+            "type": "page",
+            "value": "visit",
+            "items": []
+          },
+          {
+            "name": "Our practitioners",
+            "type": "page",
+            "value": "team",
+            "items": []
+          },
+          {
+            "name": "Our story",
+            "type": "page",
+            "value": "about",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Shop",
+        "type": "heading",
+        "items": [
+          {
+            "name": "Shop",
+            "type": "category",
+            "value": "shop",
+            "items": []
+          },
+          {
+            "name": "Gift cards",
+            "type": "product",
+            "value": "gift-card",
+            "items": []
+          },
+          {
+            "name": "Memberships",
+            "type": "page",
+            "value": "memberships",
+            "items": []
+          },
+          {
+            "name": "Packages",
+            "type": "category",
+            "value": "packages",
+            "items": []
+          }
+        ]
+      },
+      {
+        "name": "Help",
+        "type": "heading",
+        "items": [
+          {
+            "name": "Questions",
+            "type": "page",
+            "value": "faq",
+            "items": []
+          },
+          {
+            "name": "Refunds and cancelling",
+            "type": "url",
+            "value": "/policies/refund",
+            "items": []
+          },
+          {
+            "name": "Privacy",
+            "type": "url",
+            "value": "/policies/privacy",
+            "items": []
+          },
+          {
+            "name": "Terms",
+            "type": "url",
+            "value": "/policies/terms",
+            "items": []
+          }
+        ]
+      }
+    ]
+  },
+  "home_images": [
+    {
+      "key": "hero",
+      "size": "1024x1024",
+      "use": "home > hero (booking_hero) > image. Shown in a tall arch (4:5) on desktop and a near-square arch on phones, so keep the subject centred with headroom.",
+      "prompt": "A sunlit relaxation room with a tall arched window, a linen daybed with a folded oat blanket, a stoneware vase of dried grasses on the floor, pale sea-glass green limewashed walls, calm morning light, centred composition with space above.",
+      "alt": "A quiet relaxation room, with a linen daybed and an oat blanket under a tall arched window"
+    },
+    {
+      "key": "story",
+      "size": "1024x1024",
+      "use": "home > approach (story_split) > image (arch).",
+      "prompt": "A therapist's hands warming folded white towels on a low oak shelf beside a small stack of stoneware bowls, hands and forearms only, sage linen sleeves, soft side light.",
+      "alt": "A therapist's hands warming folded towels on an oak shelf beside a stack of stoneware bowls"
+    },
+    {
+      "key": "getting_here",
+      "size": "1536x1024",
+      "use": "page.visit > getting-here (story_split) > image (rounded).",
+      "prompt": "The outside of a weathered grey shingle building on a quiet harbor street, a pale green wooden door with potted grasses on either side, a bench, soft overcast morning light, no signs and no lettering anywhere.",
+      "alt": "The pale green door of our old net loft on Breakwater Road, with potted grasses and a bench"
+    },
+    {
+      "key": "practitioner_1",
+      "size": "1024x1024",
+      "use": "home > team (practitioners) > people[0].photo, and page.team > team > people[0].photo (arch).",
+      "prompt": "Editorial portrait of an invented massage therapist, a woman in her forties with short grey-streaked hair and a warm, relaxed smile, wearing a sage linen tunic, standing in a softly lit treatment room; natural skin, not a real or famous person.",
+      "alt": "Maren, one of our massage therapists, in a softly lit treatment room"
+    },
+    {
+      "key": "practitioner_2",
+      "size": "1024x1024",
+      "use": "home > team > people[1].photo, and page.team > team > people[1].photo.",
+      "prompt": "Editorial portrait of an invented esthetician, a man in his thirties with a neat beard and calm expression, wearing an oat-coloured linen apron over a white shirt, in a facial room with pale green plaster; natural skin, not a real or famous person.",
+      "alt": "Theo, one of our estheticians, in the facial room"
+    },
+    {
+      "key": "practitioner_3",
+      "size": "1024x1024",
+      "use": "home > team > people[2].photo, and page.team > team > people[2].photo.",
+      "prompt": "Editorial portrait of an invented body therapist and bathhouse host, a woman in her late twenties with dark curly hair tied back and a gentle smile, wearing a stone-coloured linen top, near a cedar sauna door; natural skin, not a real or famous person.",
+      "alt": "Ines, our body therapist and bathhouse host, by the cedar sauna door"
+    }
+  ],
+  "section_content": [
+    {
+      "groups": [
+        "header"
+      ],
+      "sections": {
+        "header": {
+          "top_line": "Open every day, until 8pm on weekdays"
+        }
+      }
+    },
+    {
+      "groups": [
+        "footer"
+      ],
+      "sections": {
+        "visit": {
+          "locations": [
+            {
+              "name": "Breakwater Road",
+              "address": "18 Breakwater Road\nPort Alder, ME 04555",
+              "hours": "Monday – Friday | 9am – 8pm\nSaturday | 9am – 7pm\nSunday | 10am – 6pm",
+              "note": "Free parking behind the building"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "hero": {
+          "image": {
+            "$image": "hero"
+          },
+          "details": "Open every day · 18 Breakwater Road"
+        },
+        "treatments": {
+          "products": {
+            "from": "products",
+            "products": [
+              "signature-massage",
+              "deep-tissue-massage",
+              "restorative-facial",
+              "brightening-facial",
+              "salt-glow",
+              "seaweed-wrap",
+              "bathhouse-circuit",
+              "couples-massage"
+            ]
+          },
+          "heading": "Signature treatments"
+        },
+        "approach": {
+          "image": {
+            "$image": "story"
+          },
+          "points": [
+            {
+              "icon": "leaf",
+              "text": "Plant oils, made in small batches"
+            },
+            {
+              "icon": "heart",
+              "text": "Time to talk before every treatment"
+            },
+            {
+              "icon": "droplet",
+              "text": "Tea in the lounge, as long as you like"
+            }
+          ],
+          "link_label": "Our story",
+          "link_href": "/pages/about"
+        },
+        "memberships": {
+          "products": {
+            "from": "products",
+            "products": [
+              "essential-membership",
+              "restore-membership",
+              "bathhouse-membership"
+            ]
+          },
+          "note": "A three-month minimum, then cancel any time. Pause for up to two months a year."
+        },
+        "packages": {
+          "products": {
+            "from": "products",
+            "products": [
+              "quiet-day",
+              "massage-series",
+              "couples-retreat"
+            ]
+          },
+          "note": "Use within 12 months. Sessions can be shared with one other person."
+        },
+        "team": {
+          "people": [
+            {
+              "photo": {
+                "$image": "practitioner_1"
+              },
+              "name": "Maren Oakley",
+              "role": "Massage therapist",
+              "credentials": "Licensed massage therapist, 12 years",
+              "specialties": "Deep tissue, Prenatal, Warm stones",
+              "bio": "Maren trained in remedial massage and loves slow, deep work. She will always ask before she goes firmer.",
+              "book_href": "/pages/book"
+            },
+            {
+              "photo": {
+                "$image": "practitioner_2"
+              },
+              "name": "Theo Barrand",
+              "role": "Esthetician",
+              "credentials": "Licensed esthetician, 7 years",
+              "specialties": "Facials, Sensitive skin",
+              "bio": "Theo keeps facials gentle and products simple, and is happiest with skin that has been through a lot.",
+              "book_href": "/pages/book"
+            },
+            {
+              "photo": {
+                "$image": "practitioner_3"
+              },
+              "name": "Ines Calloway",
+              "role": "Body therapist and bathhouse host",
+              "credentials": "5 years",
+              "specialties": "Salt glow, Wraps, Foot ritual",
+              "bio": "Ines runs the bathhouse mornings and will show you how to do a first circuit without rushing.",
+              "book_href": "/pages/book"
+            }
+          ]
+        },
+        "stories": {
+          "stories": [
+            {
+              "quote": "The calmest two hours of my month. I leave a different person.",
+              "name": "Hannah",
+              "detail": "Member since 2021",
+              "treatment": "Signature Massage",
+              "treatment_href": "/products/signature-massage"
+            },
+            {
+              "quote": "Theo listened to what my skin needed instead of selling me a routine.",
+              "name": "Priya",
+              "detail": "Port Alder",
+              "treatment": "Calm Skin Facial",
+              "treatment_href": "/products/calm-skin-facial"
+            },
+            {
+              "quote": "Hot, cold, rest, repeat. The bathhouse has become my Sunday.",
+              "name": "Jonah",
+              "detail": "Bathhouse member",
+              "treatment": "Bathhouse Circuit",
+              "treatment_href": "/products/bathhouse-circuit"
+            }
+          ]
+        },
+        "gift-cards": {
+          "product": "gift-card",
+          "points": [
+            {
+              "icon": "mail",
+              "text": "Sent by email in minutes"
+            },
+            {
+              "icon": "heart",
+              "text": "For any treatment, membership or shop order"
+            },
+            {
+              "icon": "clock",
+              "text": "Never expires"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "product"
+      ],
+      "sections": {
+        "details": {
+          "points": [
+            {
+              "icon": "clock",
+              "text": "Please arrive 10 minutes early"
+            },
+            {
+              "icon": "leaf",
+              "text": "Tell us about allergies when you book"
+            }
+          ],
+          "details": [
+            {
+              "title": "Before you come",
+              "body": "Eat lightly, drink water and leave a little time afterwards. Phones stay in the lockers."
+            }
+          ]
+        },
+        "book": {
+          "points": [
+            {
+              "icon": "clock",
+              "text": "Free to change or cancel up to 24 hours before"
+            },
+            {
+              "icon": "check",
+              "text": "Pay at the spa, or prepay above"
+            }
+          ]
+        },
+        "policies": {
+          "items": [
+            {
+              "icon": "clock",
+              "title": "Cancelling",
+              "text": "Change or cancel up to 24 hours before at no charge. Within 24 hours we charge half the treatment price."
+            },
+            {
+              "icon": "user",
+              "title": "Arriving",
+              "text": "Come 10 minutes early. If you are late, we give you as much of your treatment as the time allows."
+            },
+            {
+              "icon": "heart",
+              "title": "Your health",
+              "text": "Tell us about pregnancy, injuries or allergies when you book."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.book"
+      ],
+      "sections": {
+        "policies": {
+          "items": [
+            {
+              "icon": "clock",
+              "title": "Cancelling",
+              "text": "Change or cancel up to 24 hours before at no charge. Within 24 hours we charge half the treatment price."
+            },
+            {
+              "icon": "user",
+              "title": "Arriving",
+              "text": "Come 10 minutes early. If you are late, we give you as much of your treatment as the time allows."
+            },
+            {
+              "icon": "heart",
+              "title": "Your health",
+              "text": "Tell us about pregnancy, injuries or allergies when you book."
+            }
+          ]
+        },
+        "faq": {
+          "items": [
+            {
+              "question": "What should I wear?",
+              "answer": "Whatever is comfortable. We'll give you a robe and slippers, and you undress to your level of comfort; you are always covered except for the area being treated."
+            },
+            {
+              "question": "How early should I arrive?",
+              "answer": "Ten minutes before your appointment, or forty-five if you'd like to use the bathhouse first."
+            },
+            {
+              "question": "Can I change or cancel?",
+              "answer": "Yes, at no charge up to 24 hours before. Within 24 hours we charge half the treatment price."
+            },
+            {
+              "question": "Do you have parking?",
+              "answer": "Yes, free parking behind the building, and the number 4 bus stops at the harbor."
+            },
+            {
+              "question": "Can I give a treatment as a gift?",
+              "answer": "Yes: our gift cards work for any treatment, membership or shop order, are sent by email and never expire."
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.visit"
+      ],
+      "sections": {
+        "getting-here": {
+          "image": {
+            "$image": "getting_here"
+          },
+          "text": "Two minutes from the harbor, in the old net loft with the pale green door.",
+          "points": [
+            {
+              "icon": "user",
+              "text": "Step-free entrance and a lift"
+            },
+            {
+              "icon": "clock",
+              "text": "The number 4 bus stops at the harbor"
+            }
+          ],
+          "link_label": "Open in maps",
+          "link_href": "https://www.google.com/maps/search/?api=1&query=18%20Breakwater%20Road%2C%20Port%20Alder%2C%20ME%2004555"
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.team"
+      ],
+      "sections": {
+        "team": {
+          "people": [
+            {
+              "photo": {
+                "$image": "practitioner_1"
+              },
+              "name": "Maren Oakley",
+              "role": "Massage therapist",
+              "credentials": "Licensed massage therapist, 12 years",
+              "specialties": "Deep tissue, Prenatal, Warm stones",
+              "bio": "Maren trained in remedial massage and loves slow, deep work. She will always ask before she goes firmer.",
+              "book_href": "/pages/book"
+            },
+            {
+              "photo": {
+                "$image": "practitioner_2"
+              },
+              "name": "Theo Barrand",
+              "role": "Esthetician",
+              "credentials": "Licensed esthetician, 7 years",
+              "specialties": "Facials, Sensitive skin",
+              "bio": "Theo keeps facials gentle and products simple, and is happiest with skin that has been through a lot.",
+              "book_href": "/pages/book"
+            },
+            {
+              "photo": {
+                "$image": "practitioner_3"
+              },
+              "name": "Ines Calloway",
+              "role": "Body therapist and bathhouse host",
+              "credentials": "5 years",
+              "specialties": "Salt glow, Wraps, Foot ritual",
+              "bio": "Ines runs the bathhouse mornings and will show you how to do a first circuit without rushing.",
+              "book_href": "/pages/book"
+            }
+          ]
+        },
+        "stories": {
+          "stories": [
+            {
+              "quote": "The calmest two hours of my month. I leave a different person.",
+              "name": "Hannah",
+              "detail": "Member since 2021",
+              "treatment": "Signature Massage",
+              "treatment_href": "/products/signature-massage"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "templates": [
+        "page.memberships"
+      ],
+      "sections": {
+        "memberships": {
+          "products": {
+            "from": "products",
+            "products": [
+              "essential-membership",
+              "restore-membership",
+              "bathhouse-membership"
+            ]
+          },
+          "note": "A three-month minimum, then cancel any time. Pause for up to two months a year."
+        },
+        "packages": {
+          "products": {
+            "from": "products",
+            "products": [
+              "quiet-day",
+              "massage-series",
+              "couples-retreat"
+            ]
+          },
+          "note": "Use within 12 months. Sessions can be shared with one other person."
+        },
+        "gift-cards": {
+          "product": "gift-card",
+          "points": [
+            {
+              "icon": "mail",
+              "text": "Sent by email in minutes"
+            },
+            {
+              "icon": "heart",
+              "text": "For any treatment, membership or shop order"
+            },
+            {
+              "icon": "clock",
+              "text": "Never expires"
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "theme_settings_notes": "Section settings are in section_content (templates home, product, page.book, page.visit, page.team, page.memberships; groups header, footer). What has no section field:\n- STORE SETTINGS: support phone (207) 555-0164 and email hello@ebbwell.example (the header line, the booking fallback, the hours strip and the phone bar read them).\n- Left as the build ships them, on purpose: footer book-bar directions_href empty (the strip already links a map search). Home results (before_after) empty, so it shows nothing: AI-made before-and-after photos of skin would be invented evidence of results (unless Eric decides otherwise). The theme settings booking_app and booking_widget (Theme tab, Booking) empty until a bookings app with a booking widget exists (Stillroom declares only a packages block today); meanwhile the booking sections show the phone, email and contact page.\n- PRODUCTS: gift-card uses theme_template 'gift-card'; the three memberships are subscription-only (no one-time purchase) and have no images (their section shows none).\n- The team members and client quotes are invented for the fictional brand (no likeness of anyone real)."
+}

@@ -1,0 +1,50 @@
+{
+  "title": "Treatment",
+  "sections": [
+    {
+      "id": "details",
+      "type": "treatment_details",
+      "props": {
+        "product": "current",
+        "pairs": { "from": "up_sells", "limit": 3 },
+        "purchase": "book and buy",
+        "book_href": "#book",
+        "purchase_heading": "Prepay, or give it as a gift",
+        "points": [],
+        "details": []
+      }
+    },
+    {
+      "id": "book",
+      "type": "booking_embed",
+      "props": {
+        "heading": "Book this treatment",
+        "product": "current",
+        "anchor": "book",
+        "contact_href": "/pages/visit",
+        "points": [],
+        "tone": "tint"
+      }
+    },
+    {
+      "id": "policies",
+      "type": "booking_policies",
+      "props": {
+        "heading": "Good to know",
+        "items": [],
+        "show_policies": "show"
+      }
+    },
+    {
+      "id": "related",
+      "type": "treatment_menu",
+      "props": {
+        "collection": null,
+        "products": { "from": "related", "limit": 4 },
+        "heading": "You might also like",
+        "layout": "cards",
+        "book_button": "hide"
+      }
+    }
+  ]
+}

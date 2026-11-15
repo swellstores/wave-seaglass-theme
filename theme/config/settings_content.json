@@ -1,0 +1,48 @@
+{
+  "fields": [
+    {
+      "type": "field_group",
+      "label": "Booking",
+      "description": "Where the Book buttons lead, and the bookings app whose calendar the booking sections show.",
+      "fields": [
+        {
+          "id": "book_href", "label": "Book buttons link to", "type": "url", "default": "/pages/book",
+          "description": "The Book buttons in the header, the phone bar, the visit strip, the hero and under treatment menus: a page of your store or your booking site's https:// address. Empty: no Book buttons."
+        },
+        {
+          "id": "booking_app", "label": "Bookings app", "type": "text", "default": "",
+          "description": "The app's id, from the app's page. The booking sections show its calendar, opened on the page's treatment. Without one they show your phone, email and contact page."
+        },
+        {
+          "id": "booking_widget", "label": "Bookings app widget", "type": "text", "default": "",
+          "description": "The id of the app's booking widget, from the app's page."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Treatments",
+      "fields": [
+        {
+          "id": "duration_name", "label": "Treatment length option", "type": "text", "default": "Duration",
+          "description": "The name of the product option or attribute that holds a treatment's lengths (60 min, 90 min). Menus and treatment pages show them."
+        },
+        {
+          "id": "sessions_name", "label": "Series option", "type": "text", "default": "Sessions",
+          "description": "The name of the product option that makes a product a series (3 sessions, 6 sessions). Series show with the packages instead of in treatment menus."
+        },
+        {
+          "id": "quantity_box", "label": "Quantity box", "type": "toggle", "default": false,
+          "description": "On treatment and gift card pages, for buying several at once."
+        }
+      ]
+    },
+    {
+      "type": "field_group",
+      "label": "Header",
+      "fields": [
+        { "id": "sticky_header", "label": "Keep the header in view while scrolling", "type": "toggle", "default": true }
+      ]
+    }
+  ]
+}

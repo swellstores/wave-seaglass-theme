@@ -1,0 +1,20 @@
+{
+  "title": "Team",
+  "sections": [
+    {
+      "id": "content",
+      "type": "page_content",
+      "props": { "page": "current", "width": "narrow" }
+    },
+    {
+      "id": "team",
+      "type": "practitioners",
+      "props": { "heading": "", "people": [], "columns": "3" }
+    },
+    {
+      "id": "stories",
+      "type": "client_stories",
+      "props": { "heading": "Kind words", "stories": [], "tone": "tint" }
+    }
+  ]
+}

@@ -1,0 +1,40 @@
+{
+  "id": "seaglass",
+  "name": "Seaglass",
+  "type": "theme",
+  "version": "0.1.0",
+  "description": "A calm theme for spas, salons, clinics and wellness studios",
+  "full_description": "A calm theme for spas, salons, clinics and wellness studios: a printed-style treatment menu with durations and prices, booking through your bookings app (with a clear fallback), practitioners, memberships, packages, gift cards, results, client words, policies and opening hours on every page.",
+  "theme": {
+    "storefront": {
+      "app": "wave"
+    },
+    "listing": {
+      "industries": [
+        "wellness",
+        "beauty"
+      ],
+      "styles": [
+        "refined",
+        "minimal"
+      ],
+      "features": [
+        "bookings",
+        "menu",
+        "memberships",
+        "subscriptions",
+        "bundles",
+        "gift_cards",
+        "locations",
+        "journal"
+      ],
+      "catalog_sizes": [
+        "few",
+        "some"
+      ],
+      "best_for": "Spas, salons, clinics and wellness studios that take bookings",
+      "demo_url": "https://ebbwell-demo--vo6e7drv.swell.store/__demo"
+    },
+    "apps": []
+  }
+}

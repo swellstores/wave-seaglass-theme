@@ -1,0 +1,41 @@
+{
+  "title": "Visit",
+  "sections": [
+    {
+      "id": "content",
+      "type": "page_content",
+      "props": {
+        "page": "current",
+        "width": "narrow"
+      }
+    },
+    {
+      "id": "getting-here",
+      "type": "story_split",
+      "props": {
+        "eyebrow": "Getting here",
+        "heading": "Finding us",
+        "text": "",
+        "points": [],
+        "link_label": "Open in maps",
+        "link_href": "",
+        "image_side": "right",
+        "shape": "rounded",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "contact",
+      "type": "contact_form",
+      "props": {}
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "props": {
+        "heading": "Common questions",
+        "items": []
+      }
+    }
+  ]
+}

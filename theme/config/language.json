@@ -1,0 +1,106 @@
+{
+  "$format": 1,
+  "booking": {
+    "$label": "Booking",
+    "$notes": {
+      "book": "Book button in the header, the bottom bar and at the end of a treatment menu",
+      "book_named": "A treatment page's Book button, its full name (screen readers); {name} is the treatment",
+      "bar": "The bottom booking bar's name (screen readers)",
+      "call": "Call button in the bottom bar and the booking fallback",
+      "call_named": "Call link's full name (screen readers); {phone} is the store's number",
+      "directions": "Directions link in the bottom bar",
+      "fallback_title": "Booking section heading when online booking isn't set up or can't load",
+      "fallback_text": "Booking section text when online booking isn't set up or can't load",
+      "message": "Link to the contact page in the booking fallback",
+      "policies": "The store's policy links in the booking notes (screen readers)"
+    },
+    "book": "Book now",
+    "book_named": "Book {name}",
+    "bar": "Book an appointment",
+    "call": "Call",
+    "call_named": "Call {phone}",
+    "directions": "Directions",
+    "fallback_title": "Book by phone or message",
+    "fallback_text": "Call or send us a message and we'll find a time that suits you.",
+    "message": "Send a message",
+    "policies": "Our policies"
+  },
+  "treatment": {
+    "$label": "Treatments",
+    "$notes": {
+      "from": "Price of a treatment with several lengths; {price} is the lowest",
+      "duration": "Word before a treatment's durations (screen readers)",
+      "unavailable": "Price place of a treatment that can't be bought online",
+      "addons": "Heading over a treatment's add-ons (its up-sells)"
+    },
+    "from": "From {price}",
+    "duration": "Duration",
+    "unavailable": "Not available online",
+    "addons": "Add to your visit"
+  },
+  "membership": {
+    "$label": "Memberships",
+    "$notes": {
+      "join": "Join button on a membership",
+      "per_day": "After a membership's price, billed daily",
+      "per_week": "After a membership's price, billed weekly",
+      "per_month": "After a membership's price, billed monthly",
+      "per_year": "After a membership's price, billed yearly",
+      "per_period": "After a membership's price, billed every few periods; {period} is filled in (\"3 months\")",
+      "includes": "Name of a membership's list of benefits (screen readers)",
+      "plans": "Name of a membership's plan choice (screen readers)",
+      "trial_days": "Badge on a membership whose plan starts with free days; {days} is filled in (\"7 days\")"
+    },
+    "join": "Join",
+    "per_day": "a day",
+    "per_week": "a week",
+    "per_month": "a month",
+    "per_year": "a year",
+    "per_period": "every {period}",
+    "includes": "What's included",
+    "plans": "Billing",
+    "trial_days": "First {days} free"
+  },
+  "package": {
+    "$label": "Packages",
+    "$notes": {
+      "buy": "Buy button on a package",
+      "includes": "Name of a package's list of what's included (screen readers)"
+    },
+    "buy": "Buy",
+    "includes": "Includes"
+  },
+  "gift": {
+    "$label": "Gift cards",
+    "$notes": {
+      "card": "Words printed on the drawn gift card",
+      "amounts": "Label before a gift card's amounts",
+      "buy": "Button to a gift card's page"
+    },
+    "card": "Gift card",
+    "amounts": "Amounts",
+    "buy": "Buy a gift card"
+  },
+  "visit": {
+    "$label": "Visit and hours",
+    "$notes": {
+      "directions": "Directions link under an address",
+      "directions_to": "Directions link's full name (screen readers); {name} is the location",
+      "contact": "Heading over the phone and email in the visit details"
+    },
+    "directions": "Get directions",
+    "directions_to": "Directions to {name}",
+    "contact": "Contact"
+  },
+  "practitioner": {
+    "$label": "Practitioners",
+    "$notes": {
+      "book_with": "Link under a practitioner; {name} is their first name or name",
+      "about": "Opens a practitioner's bio; {name} is filled in",
+      "specialties": "Name of a practitioner's list of specialties (screen readers)"
+    },
+    "book_with": "Book with {name}",
+    "about": "About {name}",
+    "specialties": "Specialties"
+  }
+}

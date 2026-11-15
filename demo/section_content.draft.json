@@ -1,0 +1,227 @@
+[
+  {
+    "groups": ["header"],
+    "sections": {
+      "header": {
+        "top_line": "Open every day, until 8pm on weekdays"
+      }
+    }
+  },
+  {
+    "groups": ["footer"],
+    "sections": {
+      "visit": {
+        "locations": [
+          {
+            "name": "Breakwater Road",
+            "address": "18 Breakwater Road\nPort Alder, ME 04555",
+            "hours": "Monday – Friday | 9am – 8pm\nSaturday | 9am – 7pm\nSunday | 10am – 6pm",
+            "note": "Free parking behind the building"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["home"],
+    "sections": {
+      "hero": {
+        "image": { "$image": "hero" },
+        "details": "Open every day · 18 Breakwater Road"
+      },
+      "treatments": {
+        "products": { "from": "products", "products": ["signature-massage", "deep-tissue-massage", "restorative-facial", "brightening-facial", "salt-glow", "seaweed-wrap", "bathhouse-circuit", "couples-massage"] },
+        "heading": "Signature treatments"
+      },
+      "approach": {
+        "image": { "$image": "story" },
+        "points": [
+          { "icon": "leaf", "text": "Plant oils, made in small batches" },
+          { "icon": "heart", "text": "Time to talk before every treatment" },
+          { "icon": "droplet", "text": "Tea in the lounge, as long as you like" }
+        ],
+        "link_label": "Our story",
+        "link_href": "/pages/about"
+      },
+      "memberships": {
+        "products": { "from": "products", "products": ["essential-membership", "restore-membership", "bathhouse-membership"] },
+        "note": "A three-month minimum, then cancel any time. Pause for up to two months a year."
+      },
+      "packages": {
+        "products": { "from": "products", "products": ["quiet-day", "massage-series", "couples-retreat"] },
+        "note": "Use within 12 months. Sessions can be shared with one other person."
+      },
+      "team": {
+        "people": [
+          {
+            "photo": { "$image": "practitioner_1" },
+            "name": "Maren Oakley",
+            "role": "Massage therapist",
+            "credentials": "Licensed massage therapist, 12 years",
+            "specialties": "Deep tissue, Prenatal, Warm stones",
+            "bio": "Maren trained in remedial massage and loves slow, deep work. She will always ask before she goes firmer.",
+            "book_href": "/pages/book"
+          },
+          {
+            "photo": { "$image": "practitioner_2" },
+            "name": "Theo Barrand",
+            "role": "Esthetician",
+            "credentials": "Licensed esthetician, 7 years",
+            "specialties": "Facials, Sensitive skin",
+            "bio": "Theo keeps facials gentle and products simple, and is happiest with skin that has been through a lot.",
+            "book_href": "/pages/book"
+          },
+          {
+            "photo": { "$image": "practitioner_3" },
+            "name": "Ines Calloway",
+            "role": "Body therapist and bathhouse host",
+            "credentials": "5 years",
+            "specialties": "Salt glow, Wraps, Foot ritual",
+            "bio": "Ines runs the bathhouse mornings and will show you how to do a first circuit without rushing.",
+            "book_href": "/pages/book"
+          }
+        ]
+      },
+      "stories": {
+        "stories": [
+          { "quote": "The calmest two hours of my month. I leave a different person.", "name": "Hannah", "detail": "Member since 2021", "treatment": "Signature Massage", "treatment_href": "/products/signature-massage" },
+          { "quote": "Theo listened to what my skin needed instead of selling me a routine.", "name": "Priya", "detail": "Port Alder", "treatment": "Calm Skin Facial", "treatment_href": "/products/calm-skin-facial" },
+          { "quote": "Hot, cold, rest, repeat. The bathhouse has become my Sunday.", "name": "Jonah", "detail": "Bathhouse member", "treatment": "Bathhouse Circuit", "treatment_href": "/products/bathhouse-circuit" }
+        ]
+      },
+      "gift-cards": {
+        "product": "gift-card",
+        "points": [
+          { "icon": "mail", "text": "Sent by email in minutes" },
+          { "icon": "heart", "text": "For any treatment, membership or shop order" },
+          { "icon": "clock", "text": "Never expires" }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["product"],
+    "sections": {
+      "details": {
+        "points": [
+          { "icon": "clock", "text": "Please arrive 10 minutes early" },
+          { "icon": "leaf", "text": "Tell us about allergies when you book" }
+        ],
+        "details": [
+          { "title": "Before you come", "body": "Eat lightly, drink water and leave a little time afterwards. Phones stay in the lockers." }
+        ]
+      },
+      "book": {
+        "points": [
+          { "icon": "clock", "text": "Free to change or cancel up to 24 hours before" },
+          { "icon": "check", "text": "Pay at the spa, or prepay above" }
+        ]
+      },
+      "policies": {
+        "items": [
+          { "icon": "clock", "title": "Cancelling", "text": "Change or cancel up to 24 hours before at no charge. Within 24 hours we charge half the treatment price." },
+          { "icon": "user", "title": "Arriving", "text": "Come 10 minutes early. If you are late, we give you as much of your treatment as the time allows." },
+          { "icon": "heart", "title": "Your health", "text": "Tell us about pregnancy, injuries or allergies when you book." }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["page.book"],
+    "sections": {
+      "policies": {
+        "items": [
+          { "icon": "clock", "title": "Cancelling", "text": "Change or cancel up to 24 hours before at no charge. Within 24 hours we charge half the treatment price." },
+          { "icon": "user", "title": "Arriving", "text": "Come 10 minutes early. If you are late, we give you as much of your treatment as the time allows." },
+          { "icon": "heart", "title": "Your health", "text": "Tell us about pregnancy, injuries or allergies when you book." }
+        ]
+      },
+      "faq": {
+        "items": [
+          { "question": "What should I wear?", "answer": "Whatever is comfortable. We'll give you a robe and slippers, and you undress to your level of comfort; you are always covered except for the area being treated." },
+          { "question": "How early should I arrive?", "answer": "Ten minutes before your appointment, or forty-five if you'd like to use the bathhouse first." },
+          { "question": "Can I change or cancel?", "answer": "Yes, at no charge up to 24 hours before. Within 24 hours we charge half the treatment price." },
+          { "question": "Do you have parking?", "answer": "Yes, free parking behind the building, and the number 4 bus stops at the harbor." },
+          { "question": "Can I give a treatment as a gift?", "answer": "Yes: our gift cards work for any treatment, membership or shop order, are sent by email and never expire." }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["page.visit"],
+    "sections": {
+      "getting-here": {
+        "image": { "$image": "getting_here" },
+        "text": "Two minutes from the harbor, in the old net loft with the pale green door.",
+        "points": [
+          { "icon": "user", "text": "Step-free entrance and a lift" },
+          { "icon": "clock", "text": "The number 4 bus stops at the harbor" }
+        ],
+        "link_label": "Open in maps",
+        "link_href": "https://www.google.com/maps/search/?api=1&query=18%20Breakwater%20Road%2C%20Port%20Alder%2C%20ME%2004555"
+      }
+    }
+  },
+  {
+    "templates": ["page.team"],
+    "sections": {
+      "team": {
+        "people": [
+          {
+            "photo": { "$image": "practitioner_1" },
+            "name": "Maren Oakley",
+            "role": "Massage therapist",
+            "credentials": "Licensed massage therapist, 12 years",
+            "specialties": "Deep tissue, Prenatal, Warm stones",
+            "bio": "Maren trained in remedial massage and loves slow, deep work. She will always ask before she goes firmer.",
+            "book_href": "/pages/book"
+          },
+          {
+            "photo": { "$image": "practitioner_2" },
+            "name": "Theo Barrand",
+            "role": "Esthetician",
+            "credentials": "Licensed esthetician, 7 years",
+            "specialties": "Facials, Sensitive skin",
+            "bio": "Theo keeps facials gentle and products simple, and is happiest with skin that has been through a lot.",
+            "book_href": "/pages/book"
+          },
+          {
+            "photo": { "$image": "practitioner_3" },
+            "name": "Ines Calloway",
+            "role": "Body therapist and bathhouse host",
+            "credentials": "5 years",
+            "specialties": "Salt glow, Wraps, Foot ritual",
+            "bio": "Ines runs the bathhouse mornings and will show you how to do a first circuit without rushing.",
+            "book_href": "/pages/book"
+          }
+        ]
+      },
+      "stories": {
+        "stories": [
+          { "quote": "The calmest two hours of my month. I leave a different person.", "name": "Hannah", "detail": "Member since 2021", "treatment": "Signature Massage", "treatment_href": "/products/signature-massage" }
+        ]
+      }
+    }
+  },
+  {
+    "templates": ["page.memberships"],
+    "sections": {
+      "memberships": {
+        "products": { "from": "products", "products": ["essential-membership", "restore-membership", "bathhouse-membership"] },
+        "note": "A three-month minimum, then cancel any time. Pause for up to two months a year."
+      },
+      "packages": {
+        "products": { "from": "products", "products": ["quiet-day", "massage-series", "couples-retreat"] },
+        "note": "Use within 12 months. Sessions can be shared with one other person."
+      },
+      "gift-cards": {
+        "product": "gift-card",
+        "points": [
+          { "icon": "mail", "text": "Sent by email in minutes" },
+          { "icon": "heart", "text": "For any treatment, membership or shop order" },
+          { "icon": "clock", "text": "Never expires" }
+        ]
+      }
+    }
+  }
+]

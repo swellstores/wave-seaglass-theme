@@ -1,0 +1,30 @@
+{
+  "title": "Memberships",
+  "sections": [
+    {
+      "id": "content",
+      "type": "page_content",
+      "props": { "page": "current", "width": "narrow" }
+    },
+    {
+      "id": "memberships",
+      "type": "memberships",
+      "props": { "heading": "", "products": { "from": "all", "limit": 48 }, "highlight": "2", "highlight_label": "Most popular", "tone": "page" }
+    },
+    {
+      "id": "packages",
+      "type": "packages",
+      "props": { "heading": "Packages and series", "products": { "from": "all", "limit": 48 }, "tone": "tint" }
+    },
+    {
+      "id": "gift-cards",
+      "type": "gift_cards",
+      "props": { "heading": "Gift cards", "products": { "from": "all", "limit": 48 } }
+    },
+    {
+      "id": "faq",
+      "type": "faq",
+      "props": { "heading": "Questions about memberships", "items": [] }
+    }
+  ]
+}

@@ -1,0 +1,115 @@
+{
+  "title": "Home",
+  "sections": [
+    {
+      "id": "hero",
+      "type": "booking_hero",
+      "props": {
+        "heading": "Time well spent on you",
+        "intro": "Treatments for body and mind, given with time and care.",
+        "primary_label": "Book an appointment",
+        "secondary_label": "View treatments",
+        "secondary_href": "/products",
+        "layout": "split",
+        "shape": "arch"
+      }
+    },
+    {
+      "id": "treatments",
+      "type": "treatment_menu",
+      "props": {
+        "collection": null,
+        "products": { "from": "all", "sort": "featured", "limit": 12 },
+        "eyebrow": "The menu",
+        "heading": "Treatments",
+        "layout": "menu",
+        "columns": "2",
+        "show_image": "hide",
+        "link_label": "See every treatment",
+        "link_href": "/products"
+      }
+    },
+    {
+      "id": "approach",
+      "type": "story_split",
+      "props": {
+        "eyebrow": "Our approach",
+        "heading": "A quieter kind of care",
+        "text": "We keep the pace slow and the rooms warm, and every visit starts with you: how you feel today, and what would help.",
+        "points": [],
+        "image_side": "left",
+        "shape": "arch",
+        "tone": "tint"
+      }
+    },
+    {
+      "id": "memberships",
+      "type": "memberships",
+      "props": {
+        "heading": "Memberships",
+        "intro": "A standing appointment with yourself.",
+        "products": { "from": "all", "limit": 48 },
+        "highlight": "2",
+        "highlight_label": "Most popular",
+        "tone": "page"
+      }
+    },
+    {
+      "id": "packages",
+      "type": "packages",
+      "props": {
+        "heading": "Packages and series",
+        "products": { "from": "all", "limit": 48 },
+        "tone": "tint"
+      }
+    },
+    {
+      "id": "team",
+      "type": "practitioners",
+      "props": {
+        "eyebrow": "Our practitioners",
+        "heading": "Meet the team",
+        "people": [],
+        "link_label": "The whole team",
+        "link_href": "/pages/team"
+      }
+    },
+    {
+      "id": "results",
+      "type": "before_after",
+      "props": {
+        "heading": "Results",
+        "pairs": [],
+        "tone": "tint"
+      }
+    },
+    {
+      "id": "stories",
+      "type": "client_stories",
+      "props": {
+        "heading": "Kind words",
+        "stories": [],
+        "tone": "page"
+      }
+    },
+    {
+      "id": "gift-cards",
+      "type": "gift_cards",
+      "props": {
+        "eyebrow": "Gift cards",
+        "heading": "Give an hour of calm",
+        "products": { "from": "all", "limit": 48 },
+        "tone": "tint"
+      }
+    },
+    {
+      "id": "journal",
+      "type": "post_list",
+      "props": {
+        "heading": "From the journal",
+        "posts": { "from": "latest", "limit": 3 },
+        "columns": "3"
+      }
+    }
+  ]
+}
