@@ -175,7 +175,7 @@ export default function TreatmentMenu({
           <li key={p.id}>
             <a className="tm-card" href={p.url}>
               <span className="uk-media" style={{ aspectRatio: '4 / 5', borderRadius: radius }}>
-                {p.image ? <Image image={p.image} alt="" sizes="(max-width: 900px) 50vw, 25vw" priority={i < 2} /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-accent)' }}><Icon name="leaf" size={44} /></span>}
+                {p.image ? <Image image={p.image} alt="" sizes="(max-width: 900px) calc(50vw - 36px), (max-width: 1200px) calc(25vw - 42px), 258px" priority={i < 2} /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-accent)' }}><Icon name="leaf" size={44} /></span>}
               </span>
               <ItemTitle level={level} className="tm-card-name">{p.name}</ItemTitle>
               <span style={{ display: 'flex', flexWrap: 'wrap', gap: '2px 14px', fontSize: 'var(--uk-text-sm)', color: 'var(--uk-color-text-muted)' }}>
@@ -218,7 +218,7 @@ export default function TreatmentMenu({
           <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 5fr) minmax(0, 7fr)', gap: 'clamp(32px, 6vw, 88px)', alignItems: 'start' }}>
             <div className="tm-aside">
               <div className={shape === 'rounded' ? 'uk-media tm-photo' : 'uk-media tm-photo tm-arch'}>
-                <Image image={image} sizes="(max-width: 900px) 100vw, 40vw" />
+                <Image image={image} sizes="(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(38.6vw - 37px), 426px" />
               </div>
             </div>
             <div className="tm-body">{head}{body}{actions}</div>

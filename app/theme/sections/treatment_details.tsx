@@ -112,7 +112,7 @@ export default function TreatmentDetails(p: Props) {
         <div className="uk-split" style={{ gridTemplateColumns: 'minmax(0, 1fr) minmax(0, 1fr)', gap: 'clamp(32px, 6vw, 88px)', alignItems: 'start' }}>
           <div className="td-sticky">
             <div className={p.shape === 'rounded' ? 'uk-media td-main' : 'uk-media td-main td-arch'}>
-              {main ? <Image image={main} sizes="(max-width: 900px) 100vw, 50vw" priority variantImage /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-accent)' }}><Icon name="leaf" size={72} /></span>}
+              {main ? <Image image={main} sizes="(max-width: 900px) calc(100vw - 48px), (max-width: 1200px) calc(46.4vw - 45px), 512px" priority variantImage /> : <span style={{ display: 'inline-grid', color: 'var(--uk-color-accent)' }}><Icon name="leaf" size={72} /></span>}
             </div>
             {photos.length > 1 ? (
               <ul className="td-thumbs">

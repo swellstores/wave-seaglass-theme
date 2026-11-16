@@ -93,7 +93,7 @@ export default function Packages({ t, site, eyebrow, heading, intro, products, o
             return (
               <li key={p.id}>
                 <div className="pk-card">
-                  {p.image ? <a href={p.url} className="uk-media pk-photo" tabIndex={-1} aria-hidden="true"><Image image={p.image} alt="" sizes="(max-width: 900px) 100vw, 33vw" /></a> : null}
+                  {p.image ? <a href={p.url} className="uk-media pk-photo" tabIndex={-1} aria-hidden="true"><Image image={p.image} alt="" sizes="(max-width: 900px) calc(100vw - 48px), 33vw" /></a> : null}
                   <div className="pk-body">
                     <h3 className="pk-name"><a href={p.url}>{p.name}</a></h3>
                     {sessions ? <span className="pk-meta"><Icon name="sparkle" size={16} />{sessions}</span> : null}
