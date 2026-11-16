@@ -18,9 +18,9 @@ export const schema = {
     { id: 'limit', type: 'select', label: 'At most', options: ['3', '6', '9'], default: '6' },
     { id: 'note', type: 'textarea', label: 'Small print under the packages (how long they last, sharing)' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'tint'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

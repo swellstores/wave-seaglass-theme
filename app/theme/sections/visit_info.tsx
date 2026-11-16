@@ -29,9 +29,9 @@ export const schema = {
     },
     { id: 'show_contact', type: 'select', label: 'The store\'s phone and email', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Background', options: ['tint', 'page'], default: 'tint' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

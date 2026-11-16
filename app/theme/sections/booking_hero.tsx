@@ -3,9 +3,9 @@ import type { ImageData, SiteInfo } from 'ui-kit';
 import { Container, Eyebrow, Icon, Image, safeUrl, sectionColours } from 'ui-kit';
 
 // The first screen, with the two paths the leading spa themes give a visitor: Book, or look at the treatments first.
-// Split (the words beside a photo in an arch), overlay (the words over a full-width photo, on a shade) or centred (the
+// Split (the words beside a photo in an arch), overlay (the words over a full-width photo, on a shade) or centered (the
 // words alone on a calm band). Without a photo it draws a cairn of sea-glass stones over still water, in the store's own
-// colours, so a new store looks finished before it has photography. The heading is the store's name when left empty.
+// colors, so a new store looks finished before it has photography. The heading is the store's name when left empty.
 // The Book button links where the theme setting book_href says, unless it has a link of its own. A short details line
 // (hours, where) can sit under the buttons.
 export const schema = {
@@ -23,9 +23,9 @@ export const schema = {
     { id: 'layout', type: 'select', label: 'Layout', options: ['split', 'overlay', 'centered'], default: 'split' },
     { id: 'shape', type: 'select', label: 'Photo shape (split)', options: ['arch', 'rounded'], default: 'arch' },
     { id: 'height', type: 'select', label: 'Height (overlay)', options: ['tall', 'medium', 'screen'], default: 'tall' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -53,7 +53,7 @@ type Props = {
   details?: string; image?: ImageData | null; layout?: string; shape?: string; height?: string; background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
-// A cairn of smooth stones balanced over still water, under a pale sun: drawn in the theme's colours.
+// A cairn of smooth stones balanced over still water, under a pale sun: drawn in the theme's colors.
 function Cairn() {
   const id = useId().replace(/[^a-zA-Z0-9]/g, '');
   const fill = (n: string) => `url(#${id}${n})`;

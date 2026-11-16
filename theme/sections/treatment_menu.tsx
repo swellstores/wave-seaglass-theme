@@ -30,9 +30,9 @@ export const schema = {
     { id: 'link_label', type: 'text', label: 'Second link label' },
     { id: 'link_href', type: 'url', label: 'Second link' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'tint'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -130,7 +130,7 @@ export default function TreatmentMenu({
   const duration_name = typeof ts.duration_name === 'string' ? ts.duration_name : 'Duration';
   const sessions_name = typeof ts.sessions_name === 'string' ? ts.sessions_name : 'Sessions';
   const link = { book: book_button !== 'hide' ? safeUrl(typeof ts.book_href === 'string' ? ts.book_href : '/pages/book') : undefined };
-  // the editor's labelled sample category stands in only when the section has no heading of its own
+  // the editor's labeled sample category stands in only when the section has no heading of its own
   const c = collection && typeof collection === 'object' && !(collection.sample && (heading || intro)) ? collection : null;
   const items = (products?.items ?? []).filter((p) => p && typeof p.id === 'string' && !(hide_others !== 'no' && other(p, sessions_name)));
   if (!items.length) return null;

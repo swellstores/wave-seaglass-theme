@@ -3,7 +3,7 @@ import type { ImageData } from 'ui-kit';
 import { Container, Eyebrow, Heading, Icon, Image, safeUrl, sectionColours } from 'ui-kit';
 
 // The practice's approach in a few calm lines: a photo (an arch by default; without one, a drawn cairn of sea-glass
-// stones in the store's colours) beside an eyebrow, heading, text, up to four points with icons (what makes a visit
+// stones in the store's colors) beside an eyebrow, heading, text, up to four points with icons (what makes a visit
 // here what it is) and a link. The photo can sit on either side; on phones it comes first, shorter.
 export const schema = {
   label: 'Story with photo',
@@ -25,9 +25,9 @@ export const schema = {
     { id: 'image_side', type: 'select', label: 'Photo side', options: ['left', 'right'], default: 'left' },
     { id: 'shape', type: 'select', label: 'Photo shape', options: ['arch', 'rounded'], default: 'arch' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'tint'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -62,7 +62,7 @@ type Props = {
 const ICONS = ['leaf', 'heart', 'droplet', 'sparkle', 'shield', 'clock', 'user', 'check'] as const;
 const iconOf = (v: unknown) => ((ICONS as readonly string[]).includes(v as string) ? (v as (typeof ICONS)[number]) : 'leaf');
 
-// Smooth stones balanced over still water: drawn in the theme's colours.
+// Smooth stones balanced over still water: drawn in the theme's colors.
 function Stones() {
   const id = useId().replace(/[^a-zA-Z0-9]/g, '');
   return (

@@ -1,7 +1,7 @@
 import type { ImageData } from 'ui-kit';
 import { Container, Eyebrow, Heading, Image, sectionColours, Text } from 'ui-kit';
 
-// The merchant's own results: pairs of photos joined into one frame with a hairline between them, each half labelled
+// The merchant's own results: pairs of photos joined into one frame with a hairline between them, each half labeled
 // (Before / After by default, or "Week 1" / "Week 6"), the pair's caption (the treatment, how many sessions) under it
 // and the merchant's small print under them all (results vary). Side by side on a phone too, so the two stay
 // comparable. Only pairs with both photos show; nothing without one. Its settings match the single-product theme's
@@ -26,9 +26,9 @@ export const schema = {
     { id: 'shape', type: 'select', label: 'Photo shape', options: ['square', 'portrait', 'landscape'], default: 'portrait' },
     { id: 'note', type: 'text', label: 'Small print under the photos' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'tint'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

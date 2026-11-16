@@ -18,11 +18,11 @@ export const schema = {
     { id: 'only', type: 'select', label: 'Show', options: ['products sold only by subscription', 'every product in the list'], default: 'products sold only by subscription' },
     { id: 'highlight', type: 'select', label: 'Highlighted tier', options: ['none', '1', '2', '3', '4'], default: '2' },
     { id: 'highlight_label', type: 'text', label: 'Highlighted tier label', default: 'Most popular' },
-    { id: 'note', type: 'textarea', label: 'Small print under the tiers (terms, cancelling)' },
+    { id: 'note', type: 'textarea', label: 'Small print under the tiers (terms, canceling)' },
     { id: 'tone', type: 'select', label: 'Background', options: ['tint', 'page'], default: 'tint' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

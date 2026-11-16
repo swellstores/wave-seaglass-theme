@@ -1,7 +1,7 @@
 import type { ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
 import { Container, Eyebrow, Heading, Icon, ProductForm, sectionColours } from 'ui-kit';
 
-// Gift cards, from Swell's own gift card products: a gift card drawn in the store's colours (its logo or name, the words
+// Gift cards, from Swell's own gift card products: a gift card drawn in the store's colors (its logo or name, the words
 // "Gift card" and its first amount) beside the merchant's words, the card's amounts (the values of its option; each links
 // to that amount on its page where Swell's data gives one, which lists don't) and a button to its page. On the gift card's own page (the product template
 // for gift cards) the buy box takes the amounts' place. The card is the one picked here, else the first gift card
@@ -25,9 +25,9 @@ export const schema = {
       default: [],
     },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'tint'], default: 'page' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -62,7 +62,7 @@ const iconOf = (v: unknown) => ((ICONS as readonly string[]).includes(v as strin
 
 export default function GiftCards({ t, site, eyebrow, heading, intro, product, products, card_line, points = [], tone = 'page', ...colours }: Props) {
   const picked = product && typeof product === 'object' && typeof product.id === 'string' ? product : null;
-  // a real gift card the list holds beats the editor's labelled sample for an unpicked card
+  // a real gift card the list holds beats the editor's labeled sample for an unpicked card
   const found = (products?.items ?? []).find((p) => p && p.type === 'giftcard' && !p.sample) ?? null;
   const card = (picked && !picked.sample ? picked : null) ?? found ?? picked;
   if (!card) return null;

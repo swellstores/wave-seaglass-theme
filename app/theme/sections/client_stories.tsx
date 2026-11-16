@@ -2,7 +2,7 @@ import type { ImageData } from 'ui-kit';
 import { Container, Eyebrow, Heading, Icon, Image, safeUrl, sectionColours } from 'ui-kit';
 
 // Clients in their own words: each quote in the serif's italic, with the client's name, a detail (a town, "client since
-// 2019") and the treatment they had, which can link to its page. One quote alone shows large and centred; several show
+// 2019") and the treatment they had, which can link to its page. One quote alone shows large and centered; several show
 // as calm cards. Only the merchant's real quotes: none ships with the theme, and the section shows nothing until one is
 // added. A reviews app's widget is the place for collected reviews; this is for words the merchant was given.
 export const schema = {
@@ -23,9 +23,9 @@ export const schema = {
       default: [],
     },
     { id: 'tone', type: 'select', label: 'Background', options: ['tint', 'page'], default: 'tint' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

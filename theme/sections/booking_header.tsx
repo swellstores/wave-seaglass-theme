@@ -18,9 +18,9 @@ export const schema = {
     { id: 'top_line', type: 'text', label: 'Short line above the header on wide screens (hours, a location)' },
     { id: 'show_phone', type: 'select', label: 'The store\'s phone above the header', options: ['show', 'hide'], default: 'show' },
     { id: 'book_on_phones', type: 'select', label: 'Book button on phones (the bottom bar has one)', options: ['hide', 'show'], default: 'hide' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 

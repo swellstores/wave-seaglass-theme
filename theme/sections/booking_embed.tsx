@@ -28,9 +28,9 @@ export const schema = {
       default: [],
     },
     { id: 'tone', type: 'select', label: 'Background', options: ['tint', 'page'], default: 'tint' },
-    { id: 'background_colour', type: 'color', label: 'Background colour' },
-    { id: 'text_colour', type: 'color', label: 'Text colour' },
-    { id: 'accent_colour', type: 'color', label: 'Accent colour' },
+    { id: 'background_colour', type: 'color', label: 'Background color' },
+    { id: 'text_colour', type: 'color', label: 'Text color' },
+    { id: 'accent_colour', type: 'color', label: 'Accent color' },
   ],
 } as const;
 
@@ -65,7 +65,7 @@ export default function BookingEmbed({
   const ts = site?.theme_settings ?? {};
   const app = typeof ts.booking_app === 'string' ? ts.booking_app.trim() : '';
   const block = typeof ts.booking_widget === 'string' ? ts.booking_widget.trim() : '';
-  // the page's own treatment (the editor's labelled sample on other pages is left out)
+  // the page's own treatment (the editor's labeled sample on other pages is left out)
   const item = product && typeof product === 'object' && typeof product.id === 'string' && !product.sample ? product : null;
   const widget = app && block && APP_ID.test(app) && BLOCK_ID.test(block) ? { app, block } : null;
   const link = {
