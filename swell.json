@@ -4,6 +4,9 @@
   "type": "theme",
   "version": "0.1.0",
   "description": "A calm theme for spas, salons, clinics and wellness studios",
+  "price": 149,
+  "orig_price": 250,
+  "price_interval": "once",
   "theme": {
     "storefront": {
       "app": "wave"
