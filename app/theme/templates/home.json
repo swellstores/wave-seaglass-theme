@@ -5,8 +5,8 @@
       "id": "hero",
       "type": "booking_hero",
       "props": {
-        "heading": "Time well spent on you",
-        "intro": "Treatments for body and mind, given with time and care.",
+        "heading": "Discover our treatments",
+        "intro": "Browse our treatments and book online.",
         "primary_label": "Book an appointment",
         "secondary_label": "View treatments",
         "secondary_href": "/products",
@@ -33,9 +33,9 @@
       "id": "approach",
       "type": "story_split",
       "props": {
-        "eyebrow": "Our approach",
-        "heading": "A quieter kind of care",
-        "text": "We keep the pace slow and the rooms warm, and every visit starts with you: how you feel today, and what would help.",
+        "eyebrow": "About us",
+        "heading": "Our approach",
+        "text": "Learn more about who we are and how we work.",
         "points": [],
         "image_side": "left",
         "shape": "arch",
@@ -47,7 +47,7 @@
       "type": "memberships",
       "props": {
         "heading": "Memberships",
-        "intro": "A standing appointment with yourself.",
+        "intro": "",
         "products": { "from": "all", "limit": 48 },
         "highlight": "2",
         "highlight_label": "Most popular",
@@ -97,7 +97,7 @@
       "type": "gift_cards",
       "props": {
         "eyebrow": "Gift cards",
-        "heading": "Give an hour of calm",
+        "heading": "Gift cards",
         "products": { "from": "all", "limit": 48 },
         "tone": "tint"
       }

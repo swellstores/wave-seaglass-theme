@@ -2219,6 +2219,28 @@
           ]
         }
       }
+    },
+    {
+      "templates": [
+        "home"
+      ],
+      "sections": {
+        "hero": {
+          "heading": "Time well spent on you",
+          "intro": "Treatments for body and mind, given with time and care."
+        },
+        "approach": {
+          "eyebrow": "Our approach",
+          "heading": "A quieter kind of care",
+          "text": "We keep the pace slow and the rooms warm, and every visit starts with you: how you feel today, and what would help."
+        },
+        "memberships": {
+          "intro": "A standing appointment with yourself."
+        },
+        "gift-cards": {
+          "heading": "Give an hour of calm"
+        }
+      }
     }
   ],
   "theme_settings_notes": "Section settings are in section_content (templates home, product, page.book, page.visit, page.team, page.memberships; groups header, footer). What has no section field:\n- STORE SETTINGS: support phone (207) 555-0164 and email hello@ebbwell.example (the header line, the booking fallback, the hours strip and the phone bar read them).\n- Left as the build ships them, on purpose: footer book-bar directions_href empty (the strip already links a map search). Home results (before_after) empty, so it shows nothing: AI-made before-and-after photos of skin would be invented evidence of results (unless Eric decides otherwise). The theme settings booking_app and booking_widget (Theme tab, Booking) empty until a bookings app with a booking widget exists (Stillroom declares only a packages block today); meanwhile the booking sections show the phone, email and contact page.\n- PRODUCTS: gift-card uses theme_template 'gift-card'; the three memberships are subscription-only (no one-time purchase) and have no images (their section shows none).\n- The team members and client quotes are invented for the fictional brand (no likeness of anyone real)."
