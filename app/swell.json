@@ -4,7 +4,6 @@
   "type": "theme",
   "version": "0.1.0",
   "description": "A calm theme for spas, salons, clinics and wellness studios",
-  "full_description": "A calm theme for spas, salons, clinics and wellness studios: a printed-style treatment menu with durations and prices, booking through your bookings app (with a clear fallback), practitioners, memberships, packages, gift cards, results, client words, policies and opening hours on every page.",
   "theme": {
     "storefront": {
       "app": "wave"
