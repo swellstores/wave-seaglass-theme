@@ -5,14 +5,83 @@
       "id": "details",
       "type": "treatment_details",
       "props": {
-        "product": "current",
-        "pairs": { "from": "up_sells", "limit": 3 },
-        "purchase": "book and buy",
-        "book_href": "#book",
-        "purchase_heading": "Prepay, or give it as a gift",
-        "points": [],
-        "details": []
-      }
+        "product": "current"
+      },
+      "blocks": [
+        {
+          "id": "treatment_title",
+          "type": "treatment_title",
+          "props": {}
+        },
+        {
+          "id": "treatment_facts",
+          "type": "treatment_facts",
+          "props": {
+            "price": "hide"
+          }
+        },
+        {
+          "id": "product_description",
+          "type": "product_description",
+          "props": {}
+        },
+        {
+          "id": "book_button",
+          "type": "book_button",
+          "props": {
+            "href": "#book"
+          }
+        },
+        {
+          "id": "purchase_heading",
+          "type": "purchase_heading",
+          "props": {
+            "text": "Prepay, or give it as a gift"
+          }
+        },
+        {
+          "id": "product_price",
+          "type": "product_price",
+          "props": {}
+        },
+        {
+          "id": "variant_picker",
+          "type": "variant_picker",
+          "props": {}
+        },
+        {
+          "id": "purchase_options",
+          "type": "purchase_options",
+          "props": {}
+        },
+        {
+          "id": "quantity_box",
+          "type": "quantity_box",
+          "props": {}
+        },
+        {
+          "id": "add_to_cart",
+          "type": "add_to_cart",
+          "props": {}
+        },
+        {
+          "id": "treatment_notes",
+          "type": "treatment_notes",
+          "props": {
+            "points": []
+          }
+        },
+        {
+          "id": "treatment_addons",
+          "type": "treatment_addons",
+          "props": {
+            "products": {
+              "from": "up_sells",
+              "limit": 3
+            }
+          }
+        }
+      ]
     },
     {
       "id": "book",
@@ -40,7 +109,10 @@
       "type": "treatment_menu",
       "props": {
         "collection": null,
-        "products": { "from": "related", "limit": 4 },
+        "products": {
+          "from": "related",
+          "limit": 4
+        },
         "heading": "You might also like",
         "layout": "cards",
         "book_button": "hide"

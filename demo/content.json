@@ -1994,20 +1994,97 @@
       ],
       "sections": {
         "details": {
-          "points": [
+          "_blocks": [
             {
-              "icon": "clock",
-              "text": "Please arrive 10 minutes early"
+              "id": "treatment_title",
+              "type": "treatment_title",
+              "props": {}
             },
             {
-              "icon": "leaf",
-              "text": "Tell us about allergies when you book"
-            }
-          ],
-          "details": [
+              "id": "treatment_facts",
+              "type": "treatment_facts",
+              "props": {
+                "price": "hide"
+              }
+            },
             {
-              "title": "Before you come",
-              "body": "Eat lightly, drink water and leave a little time afterwards. Phones stay in the lockers."
+              "id": "product_description",
+              "type": "product_description",
+              "props": {}
+            },
+            {
+              "id": "book_button",
+              "type": "book_button",
+              "props": {
+                "href": "#book"
+              }
+            },
+            {
+              "id": "purchase_heading",
+              "type": "purchase_heading",
+              "props": {
+                "text": "Prepay, or give it as a gift"
+              }
+            },
+            {
+              "id": "product_price",
+              "type": "product_price",
+              "props": {}
+            },
+            {
+              "id": "variant_picker",
+              "type": "variant_picker",
+              "props": {}
+            },
+            {
+              "id": "purchase_options",
+              "type": "purchase_options",
+              "props": {}
+            },
+            {
+              "id": "quantity_box",
+              "type": "quantity_box",
+              "props": {}
+            },
+            {
+              "id": "add_to_cart",
+              "type": "add_to_cart",
+              "props": {}
+            },
+            {
+              "id": "treatment_notes",
+              "type": "treatment_notes",
+              "props": {
+                "points": [
+                  {
+                    "icon": "clock",
+                    "text": "Please arrive 10 minutes early"
+                  },
+                  {
+                    "icon": "leaf",
+                    "text": "Tell us about allergies when you book"
+                  }
+                ]
+              }
+            },
+            {
+              "id": "collapsible_row",
+              "type": "collapsible_row",
+              "props": {
+                "title": "Before you come",
+                "text": "Eat lightly, drink water and leave a little time afterwards. Phones stay in the lockers.",
+                "open": "open"
+              }
+            },
+            {
+              "id": "treatment_addons",
+              "type": "treatment_addons",
+              "props": {
+                "products": {
+                  "from": "up_sells",
+                  "limit": 3
+                }
+              }
             }
           ]
         },
