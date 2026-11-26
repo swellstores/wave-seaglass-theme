@@ -17,7 +17,7 @@ export default function TreatmentAddons({ t, products }: Props) {
   return (
     <div>
       <h2 style={{ margin: '0 0 var(--uk-space-3)', fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-heading-sm)', fontWeight: 400, color: 'var(--uk-color-heading)' }}>{t('treatment.addons')}</h2>
-      <SellList list={products} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out') }} />
+      <SellList list={products} labels={{ add: t('product.quick_add'), choose: t('product.choose'), was: t('product.was'), now: t('product.now'), sold_out: t('product.sold_out'), rating: (average, count) => t('product.rated', { average, count }) }} />
     </div>
   );
 }
