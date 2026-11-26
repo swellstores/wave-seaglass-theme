@@ -1,5 +1,5 @@
 import type { ProductData, SectionContext, SiteInfo, Translate } from 'ui-kit';
-import { Icon, sectionProduct } from 'ui-kit';
+import { Icon, sectionProduct, Stars } from 'ui-kit';
 
 // The treatment's facts between two rules: its durations (its "Duration" option or attribute: the theme setting
 // duration_name), its price ("from" the least when its lengths differ; shown when the page sells it only by booking)
@@ -39,9 +39,7 @@ export default function TreatmentFacts({ t, site, section, price }: Props) {
       {cost ? <span className="td-fact"><strong>{item.options.some((o) => o.variant && o.values.length > 1) ? t('treatment.from', { price: cost.formatted }) : cost.formatted}</strong></span> : null}
       {rating ? (
         <span className="td-fact">
-          <span aria-hidden="true" style={{ display: 'inline-flex', gap: 2, color: 'var(--uk-color-highlight)' }}>
-            {Array.from({ length: Math.round(Math.min(5, Math.max(0, rating.average))) }, (_, i) => <Icon key={i} name="star" size={14} />)}
-          </span>
+          <Stars average={rating.average} size={14} />
           {t('product.rating', { average: String(Math.round(rating.average * 10) / 10), count: String(rating.count) })}
         </span>
       ) : null}
