@@ -50,6 +50,16 @@ export const schema = {
       { type: 'quantity_box' }, { type: 'add_to_cart' }, { type: 'treatment_notes', props: { points: [] } }, { type: 'treatment_addons', props: { products: { from: 'up_sells', limit: 3 } } },
     ],
     required: ['add_to_cart'],
+    migrate: [
+      { block: ['purchase_heading', 'product_price', 'variant_picker', 'purchase_options', 'quantity_box', 'add_to_cart'], when: { purchase: 'book only' }, hide: true },
+      { block: 'treatment_facts', when: { purchase: 'book only' }, set: { price: 'show' } },
+      { block: ['book_button', 'purchase_heading'], when: { purchase: 'buy only' }, hide: true },
+      { block: 'book_button', props: { href: 'book_href' } },
+      { block: 'purchase_heading', props: { text: 'purchase_heading' } },
+      { block: 'treatment_notes', props: { points: 'points' } },
+      { add: 'collapsible_row', items: 'details', props: { title: 'title', text: 'body' }, set: { open: 'closed' }, first: { open: 'open' }, after: 'treatment_notes' },
+      { block: 'treatment_addons', props: { products: 'pairs' } },
+    ],
   },
 } as const;
 

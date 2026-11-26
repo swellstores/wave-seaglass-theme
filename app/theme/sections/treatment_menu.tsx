@@ -1,6 +1,6 @@
-import type { ReactNode } from 'react';
+import type { CSSProperties, ReactNode } from 'react';
 import type { CollectionData, ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
-import { Breadcrumbs, Container, Eyebrow, Heading, Icon, Image, Price, safeUrl, sectionColours } from 'ui-kit';
+import { Breadcrumbs, Container, Eyebrow, Heading, Icon, Image, Price, safeUrl, sectionColours, Stars } from 'ui-kit';
 
 // A category's treatments as a printed spa menu: each treatment's name and price on one line joined by a dotted
 // leader, its durations and one line of its description under it; or as photo cards. A treatment is a store product:
@@ -99,6 +99,19 @@ const other = (p: ProductData, sessions: string) => p.type === 'giftcard' || p.t
 const ARCH = '999px 999px var(--uk-radius-md) var(--uk-radius-md)';
 
 // A treatment's name: an h3 under the section's heading, else an h2.
+// A reviews app's rating (product.rating): the stars and the count, read out in the Store text's words; nothing without one.
+function CardStars({ p, t, style }: { p: ProductData; t: Translate; style?: CSSProperties }) {
+  const r = p.rating;
+  if (!r || !(r.count > 0)) return null;
+  return (
+    <p className="uk-card-rating" style={style}>
+      <Stars average={r.average} />
+      <span aria-hidden="true">{`(${r.count})`}</span>
+      <span className="uk-visually-hidden">{t('product.rated', { average: r.average, count: r.count })}</span>
+    </p>
+  );
+}
+
 function ItemTitle({ level, className, children }: { level: 2 | 3; className: string; children?: ReactNode }) {
   return level === 3 ? <h3 className={className}>{children}</h3> : <h2 className={className}>{children}</h2>;
 }
@@ -182,6 +195,7 @@ export default function TreatmentMenu({
                 {time ? <Duration t={t} time={time} /> : null}
                 <span style={{ fontWeight: 600, color: 'var(--uk-color-ink)' }}><PriceText t={t} p={p} /></span>
               </span>
+              <CardStars p={p} t={t} />
             </a>
           </li>
         );
@@ -199,6 +213,7 @@ export default function TreatmentMenu({
               <span className="tm-leader" aria-hidden="true" />
               <span style={{ flex: 'none', fontWeight: 600, color: 'var(--uk-color-ink)' }}><PriceText t={t} p={p} /></span>
             </div>
+            <CardStars p={p} t={t} style={{ marginTop: 'var(--uk-space-1)' }} />
             {time || line ? (
               <p style={{ margin: 'var(--uk-space-1) 0 0', fontSize: 'var(--uk-text-sm)', lineHeight: 1.55, color: 'var(--uk-color-text-muted)' }}>
                 {time ? <span style={{ marginRight: 12, fontWeight: 600, color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}><Duration t={t} time={time} /></span> : null}

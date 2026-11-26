@@ -1,5 +1,5 @@
 import type { ProductData, ProductList, SiteInfo, Translate } from 'ui-kit';
-import { Container, Eyebrow, Heading, Icon, Image, Price, QuickAdd, sectionColours } from 'ui-kit';
+import { Container, Eyebrow, Heading, Icon, Image, Price, QuickAdd, sectionColours, Stars } from 'ui-kit';
 
 // Packages and series, sold as named experiences: each with its photo, name, what's included (the bullet list in its
 // description, else its first lines), its session counts (the values of its "Sessions" option, each with its own price;
@@ -65,6 +65,19 @@ function sessionsOf(p: ProductData, name: string): string {
   return o.values.join(' · ');
 }
 
+// A reviews app's rating (product.rating): the stars and the count, read out in the Store text's words; nothing without one.
+function CardStars({ p, t }: { p: ProductData; t: Translate }) {
+  const r = p.rating;
+  if (!r || !(r.count > 0)) return null;
+  return (
+    <p className="uk-card-rating" style={{ margin: 0 }}>
+      <Stars average={r.average} />
+      <span aria-hidden="true">{`(${r.count})`}</span>
+      <span className="uk-visually-hidden">{t('product.rated', { average: r.average, count: r.count })}</span>
+    </p>
+  );
+}
+
 export default function Packages({ t, site, eyebrow, heading, intro, products, only = 'bundles and series', limit = '6', note, tone = 'page', ...colours }: Props) {
   // the sessions option's name: the theme's setting (its default without theme settings in the site data)
   const setting = site?.theme_settings?.sessions_name;
@@ -96,6 +109,7 @@ export default function Packages({ t, site, eyebrow, heading, intro, products, o
                   {p.image ? <a href={p.url} className="uk-media pk-photo" tabIndex={-1} aria-hidden="true"><Image image={p.image} alt="" sizes="(max-width: 900px) calc(100vw - 48px), 33vw" /></a> : null}
                   <div className="pk-body">
                     <h3 className="pk-name"><a href={p.url}>{p.name}</a></h3>
+                    <CardStars p={p} t={t} />
                     {sessions ? <span className="pk-meta"><Icon name="sparkle" size={16} />{sessions}</span> : null}
                     {items.length ? (
                       <ul className="pk-list" aria-label={t('package.includes') || undefined}>{items.map((b, i) => <li key={i}><Icon name="check" size={15} /><span>{b.text}</span></li>)}</ul>
