@@ -1,43 +1,43 @@
 {
-  "id": "seaglass",
-  "name": "Seaglass",
-  "type": "theme",
-  "version": "1.0.7",
-  "description": "A calm theme for spas, salons, clinics and wellness studios",
-  "support_email": "support@swell.is",
-  "documentation_url": "https://developers.swell.is/app-guides/wave",
-  "preview_src": "assets/preview.png",
-  "preview_mobile_src": "assets/preview-mobile.png",
-  "theme": {
-    "storefront": {
-      "app": "wave"
-    },
-    "listing": {
-      "industries": [
-        "wellness",
-        "beauty"
-      ],
-      "styles": [
-        "refined",
-        "minimal"
-      ],
-      "features": [
-        "bookings",
-        "menu",
-        "memberships",
-        "subscriptions",
-        "bundles",
-        "gift_cards",
-        "locations",
-        "journal"
-      ],
-      "catalog_sizes": [
-        "few",
-        "some"
-      ],
-      "best_for": "Spas, salons, clinics and wellness studios that take bookings",
-      "demo_url": "https://ebbwell-demo--vo6e7drv--preview.swell.store/__demo"
-    },
-    "apps": []
-  }
+	"id": "seaglass",
+	"name": "Seaglass",
+	"type": "theme",
+	"version": "1.0.8",
+	"description": "A calm theme for spas, salons, clinics and wellness studios",
+	"support_email": "support@swell.is",
+	"documentation_url": "https://developers.swell.is/app-guides/wave",
+	"preview_src": "assets/preview.png",
+	"preview_mobile_src": "assets/preview-mobile.png",
+	"theme": {
+		"storefront": {
+			"app": "wave"
+		},
+		"listing": {
+			"industries": [
+				"wellness",
+				"beauty"
+			],
+			"styles": [
+				"refined",
+				"minimal"
+			],
+			"features": [
+				"bookings",
+				"menu",
+				"memberships",
+				"subscriptions",
+				"bundles",
+				"gift_cards",
+				"locations",
+				"journal"
+			],
+			"catalog_sizes": [
+				"few",
+				"some"
+			],
+			"best_for": "Spas, salons, clinics and wellness studios that take bookings",
+			"demo_url": "https://ebbwell-demo--vo6e7drv--preview.swell.store/__demo"
+		},
+		"apps": []
+	}
 }
