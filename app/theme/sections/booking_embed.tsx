@@ -5,7 +5,7 @@ import { AppEmbed, Container, Eyebrow, Heading, Icon, safeUrl, sectionColours, t
 // app's widget, named by the app's id and its widget's id (from the app's page; the theme settings booking_app and
 // booking_widget, so every booking section shows the same calendar), placed in the theme's own card and given the
 // treatment of the page it is on (product_id, product_slug, product_name), so the app can open on it. The app draws
-// the calendar; the theme never takes bookings itself (unique functionality lives in companion apps). Without an app, or before
+// the calendar; the theme never takes bookings itself (unique functionality lives in apps). Without an app, or before
 // its script runs, shoppers see a clear way to book anyway: the merchant's own booking link, the store's phone and
 // email (from its settings) and the contact page. Beside it, the merchant's notes (cancellation, arrival).
 export const schema = {
