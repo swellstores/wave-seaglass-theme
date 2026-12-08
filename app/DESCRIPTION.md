@@ -19,3 +19,5 @@ Seaglass is a theme for spas, salons, clinics and wellness studios: businesses t
 **Light and accessible.** Pages render on the server, and every control is a plain link or form that works without scripts. Images keep their space, every text color meets AA contrast, and motion stops for shoppers who ask for less.
 
 **Good to know.** Online booking needs a bookings app from the Swell App Store that offers a booking widget. Without one, booking areas show your phone, email, contact page and your own booking link. Address and hours are typed into the theme, and the map is a directions link, not an embedded map. Each menu section shows one category, and there is no class timetable or open-now sign. Practitioners, client words, results and policies ship empty and stay hidden until you add them.
+
+**Free and open source.** Seaglass costs nothing to install, customize or publish, and [its source is on GitHub](https://github.com/swellstores/wave-seaglass-theme) under the MIT license.
