@@ -16,7 +16,7 @@ export const schema = {
     { id: 'products', type: 'product_list', label: 'Packages', max: 48, default: { from: 'all', limit: 48 } },
     { id: 'only', type: 'select', label: 'Show', options: ['bundles and series', 'every product in the list'], default: 'bundles and series' },
     { id: 'limit', type: 'select', label: 'At most', options: ['3', '6', '9'], default: '6' },
-    { id: 'note', type: 'textarea', label: 'Small print under the packages (how long they last, sharing)' },
+    { id: 'note', type: 'textarea', label: 'Small print under the packages', help: 'For example, how long they last and sharing.' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'tint'], default: 'page' },
     { id: 'background_colour', type: 'color', label: 'Background color' },
     { id: 'text_colour', type: 'color', label: 'Text color' },

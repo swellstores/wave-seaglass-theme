@@ -15,10 +15,10 @@ export const schema = {
       item: [
         { id: 'quote', type: 'textarea', label: 'Quote' },
         { id: 'name', type: 'text', label: 'Name' },
-        { id: 'detail', type: 'text', label: 'Detail (a town, client since)' },
+        { id: 'detail', type: 'text', label: 'Detail', help: 'For example, a town or how long they have been a client.' },
         { id: 'treatment', type: 'text', label: 'Treatment they had' },
         { id: 'treatment_href', type: 'url', label: 'Treatment link' },
-        { id: 'photo', type: 'image', label: 'Photo (with their permission)' },
+        { id: 'photo', type: 'image', label: 'Photo', help: 'Use a photo only with their permission.' },
       ],
       default: [],
     },

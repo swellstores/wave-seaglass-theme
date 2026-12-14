@@ -7,7 +7,7 @@ export const schema = {
   label: 'Book button',
   icon: 'calendar',
   fields: [
-    { id: 'href', type: 'url', label: 'Link (#book: the booking section on this page)', default: '#book' },
+    { id: 'href', type: 'url', label: 'Link', help: 'Use #book for the booking section on this page.', default: '#book' },
   ],
 } as const;
 

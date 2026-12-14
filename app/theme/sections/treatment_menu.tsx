@@ -15,11 +15,11 @@ import { Breadcrumbs, CardRating, Container, Eyebrow, Heading, Icon, Image, Pric
 export const schema = {
   label: 'Treatment menu',
   fields: [
-    { id: 'collection', type: 'collection', label: 'Category (its name, description and photo head the menu)', default: 'current' },
+    { id: 'collection', type: 'collection', label: 'Category', help: 'Its name, description and photo head the menu.', default: 'current' },
     { id: 'products', type: 'product_list', label: 'Treatments', max: 48, default: { from: 'collection', collection: 'current', limit: 24 } },
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
-    { id: 'heading', type: 'text', label: 'Heading (empty: the category\'s name)' },
-    { id: 'intro', type: 'textarea', label: 'Intro (empty: the category\'s description)' },
+    { id: 'heading', type: 'text', label: 'Heading', help: 'Leave empty to use the category\'s name.' },
+    { id: 'intro', type: 'textarea', label: 'Intro', help: 'Leave empty to use the category\'s description.' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['menu', 'cards'], default: 'menu' },
     { id: 'columns', type: 'select', label: 'Menu columns on wide screens', options: ['2', '1'], default: '2' },
     { id: 'show_description', type: 'select', label: 'One line of each description', options: ['show', 'hide'], default: 'show' },

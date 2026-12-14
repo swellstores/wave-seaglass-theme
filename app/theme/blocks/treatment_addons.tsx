@@ -6,7 +6,7 @@ export const schema = {
   label: 'Add-ons',
   icon: 'grid',
   fields: [
-    { id: 'products', type: 'product_list', label: 'Add-ons (the treatment\'s up-sells)', max: 4, default: { from: 'up_sells', limit: 3 } },
+    { id: 'products', type: 'product_list', label: 'Add-ons', help: 'Shows the treatment\'s up-sells.', max: 4, default: { from: 'up_sells', limit: 3 } },
   ],
 } as const;
 

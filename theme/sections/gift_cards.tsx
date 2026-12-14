@@ -13,11 +13,11 @@ export const schema = {
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
     { id: 'heading', type: 'text', label: 'Heading', default: 'Gift cards' },
     { id: 'intro', type: 'textarea', label: 'Intro' },
-    { id: 'product', type: 'product', label: 'Gift card (a gift card\'s own page: its own)', default: 'current' },
+    { id: 'product', type: 'product', label: 'Gift card', help: 'On a gift card\'s own page, it uses that gift card.', default: 'current' },
     { id: 'products', type: 'product_list', label: 'Where to look for one when none is picked', max: 48, default: { from: 'all', limit: 48 } },
-    { id: 'card_line', type: 'text', label: 'Line on the drawn card (empty: none)' },
+    { id: 'card_line', type: 'text', label: 'Line on the drawn card', help: 'Leave empty for no line.' },
     {
-      id: 'points', type: 'list', label: 'Points (how it arrives, how long it lasts)', max: 4,
+      id: 'points', type: 'list', label: 'Points', help: 'For example, how it arrives and how long it lasts.', max: 4,
       item: [
         { id: 'icon', type: 'select', label: 'Icon', options: ['mail', 'gift', 'clock', 'heart', 'check', 'sparkle'], default: 'check' },
         { id: 'text', type: 'text', label: 'Text' },

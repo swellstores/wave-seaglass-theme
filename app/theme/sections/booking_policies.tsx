@@ -21,7 +21,7 @@ export const schema = {
       ],
       default: [],
     },
-    { id: 'show_policies', type: 'select', label: 'The store\'s policies (refund, terms, privacy)', options: ['show', 'hide'], default: 'show' },
+    { id: 'show_policies', type: 'select', label: 'The store\'s policies', help: 'Includes the refund, terms and privacy policies.', options: ['show', 'hide'], default: 'show' },
     { id: 'tone', type: 'select', label: 'Background', options: ['page', 'tint'], default: 'page' },
     { id: 'background_colour', type: 'color', label: 'Background color' },
     { id: 'text_colour', type: 'color', label: 'Text color' },

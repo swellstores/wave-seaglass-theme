@@ -10,9 +10,9 @@ import type { SiteInfo, Translate } from 'ui-kit';
 export const schema = {
   label: 'Booking bar',
   fields: [
-    { id: 'show_call', type: 'select', label: 'Call button (the store\'s phone)', options: ['show', 'hide'], default: 'show' },
-    { id: 'directions_href', type: 'url', label: 'Directions link (your map listing; empty: no button)' },
-    { id: 'wide', type: 'select', label: 'On wide screens (the header\'s Book button stays in view there)', options: ['hide', 'floating button'], default: 'hide' },
+    { id: 'show_call', type: 'select', label: 'Call button', help: 'Calls the store\'s phone number.', options: ['show', 'hide'], default: 'show' },
+    { id: 'directions_href', type: 'url', label: 'Directions link', help: 'Use your map listing. Leave empty to hide the button.' },
+    { id: 'wide', type: 'select', label: 'On wide screens', help: 'The header\'s Book button stays in view there.', options: ['hide', 'floating button'], default: 'hide' },
   ],
 } as const;
 

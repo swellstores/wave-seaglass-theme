@@ -8,7 +8,7 @@ export const schema = {
   label: 'Duration and rating',
   icon: 'clock',
   fields: [
-    { id: 'price', type: 'select', label: 'Price (when the page only books it)', options: ['hide', 'show'], default: 'hide' },
+    { id: 'price', type: 'select', label: 'Price', help: 'For when the page only books the treatment.', options: ['hide', 'show'], default: 'hide' },
   ],
 } as const;
 

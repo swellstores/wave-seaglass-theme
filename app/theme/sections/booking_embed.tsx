@@ -14,13 +14,13 @@ export const schema = {
     { id: 'eyebrow', type: 'text', label: 'Eyebrow' },
     { id: 'heading', type: 'text', label: 'Heading', default: 'Book an appointment' },
     { id: 'intro', type: 'textarea', label: 'Intro' },
-    { id: 'product', type: 'product', label: 'Treatment the widget opens on (a treatment page: its own)', default: 'current' },
-    { id: 'anchor', type: 'text', label: 'Link name (Book buttons link to #book)', default: 'book' },
-    { id: 'external_label', type: 'text', label: 'Your booking site: button label (when there is no app)' },
+    { id: 'product', type: 'product', label: 'Treatment the widget opens on', help: 'On a treatment page, it uses that treatment.', default: 'current' },
+    { id: 'anchor', type: 'text', label: 'Link name', help: 'Book buttons link to #book.', default: 'book' },
+    { id: 'external_label', type: 'text', label: 'Your booking site: button label', help: 'Used when there is no app.' },
     { id: 'external_href', type: 'url', label: 'Your booking site: link' },
     { id: 'contact_href', type: 'url', label: 'Contact page link', default: '/pages/visit' },
     {
-      id: 'points', type: 'list', label: 'Notes beside the booking (cancellation, arrival)', max: 4,
+      id: 'points', type: 'list', label: 'Notes beside the booking', help: 'For example, cancellation and arrival notes.', max: 4,
       item: [
         { id: 'icon', type: 'select', label: 'Icon', options: ['clock', 'check', 'shield', 'heart', 'leaf', 'chat'], default: 'check' },
         { id: 'text', type: 'text', label: 'Text' },

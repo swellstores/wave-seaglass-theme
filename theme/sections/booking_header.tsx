@@ -15,9 +15,9 @@ export const schema = {
   fields: [
     { id: 'menu', type: 'menu', label: 'Menu', default: 'main_menu' },
     { id: 'layout', type: 'select', label: 'Layout', options: ['left', 'centered'], default: 'left' },
-    { id: 'top_line', type: 'text', label: 'Short line above the header on wide screens (hours, a location)' },
+    { id: 'top_line', type: 'text', label: 'Short line above the header on wide screens', help: 'For example, hours or a location.' },
     { id: 'show_phone', type: 'select', label: 'The store\'s phone above the header', options: ['show', 'hide'], default: 'show' },
-    { id: 'book_on_phones', type: 'select', label: 'Book button on phones (the bottom bar has one)', options: ['hide', 'show'], default: 'hide' },
+    { id: 'book_on_phones', type: 'select', label: 'Book button on phones', help: 'The bottom bar already has one.', options: ['hide', 'show'], default: 'hide' },
     { id: 'background_colour', type: 'color', label: 'Background color' },
     { id: 'text_colour', type: 'color', label: 'Text color' },
     { id: 'accent_colour', type: 'color', label: 'Accent color' },
