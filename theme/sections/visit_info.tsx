@@ -130,7 +130,7 @@ export default function VisitInfo({ t, site, eyebrow, heading, intro, locations 
       <Container>
         <div className="vi-grid">
           {head ? <div>{head}</div> : null}
-          {places.slice(0, 2).map((loc, i) => <Place key={i} t={t} loc={loc} labelled={places.length > 1} />)}
+          {places.slice(0, 4).map((loc, i) => <Place key={i} t={t} loc={loc} labelled={places.length > 1} />)}
           {contactBlock}
         </div>
       </Container>
