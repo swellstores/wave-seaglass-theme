@@ -10,7 +10,7 @@ Seaglass is a theme for spas, salons, clinics and wellness studios: businesses t
 
 **Trust, stated plainly.** Practitioner profiles with portrait, role, credentials, specialties and a bio that opens in place. Before and after pairs with your small print, client words linked to the treatment they had, and cancellation, arrival and deposit notes beside links to your store policies.
 
-**Address and hours on every page.** A visit strip above the footer shows the address, opening hours, phone, directions and a Book button, for up to two locations. Book, Visit, Team and Memberships page layouts are included.
+**Address and hours on every page.** A visit strip above the footer shows the address, opening hours, phone, directions and a Book button, for up to two locations. Book, Visit, Team and Memberships page templates are included.
 
 **Your look, without code.** Set fonts, type size, spacing, page width, buttons and cards for the whole store in Wave's Theme tab, give most sections their own colors, or ask the agent to recolor the whole store. Photos sit in arches or rounded frames, and until you have photography the hero shows drawn sea-glass stones in your colors.
 
