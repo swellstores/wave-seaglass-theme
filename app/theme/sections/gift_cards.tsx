@@ -6,7 +6,8 @@ import { Container, Eyebrow, Heading, Icon, ProductForm, sectionColours } from '
 // to that amount on its page where Swell's data gives one, which lists don't) and a button to its page. On the gift card's own page (the product template
 // for gift cards) the buy box takes the amounts' place. The card is the one picked here, else the first gift card
 // product in the list (every product, by default), so a store's gift card appears without setup. The buy box has a
-// quantity box when the theme setting quantity_box is on. Nothing without one.
+// quantity box when the theme setting quantity_box is on. The logo is white (black on an accent too light
+// for it: --uk-logo-on-accent), or in its own colors. Nothing without a gift card.
 export const schema = {
   label: 'Gift cards',
   fields: [
@@ -15,6 +16,7 @@ export const schema = {
     { id: 'intro', type: 'textarea', label: 'Intro' },
     { id: 'product', type: 'product', label: 'Gift card', help: 'On a gift card\'s own page, it uses that gift card.', default: 'current' },
     { id: 'products', type: 'product_list', label: 'Where to look for one when none is picked', max: 48, default: { from: 'all', limit: 48 } },
+    { id: 'card_logo', type: 'select', label: 'Logo', help: 'One color is white, or black on a light card.', options: ['one_color', 'own_colors'], default: 'one_color' },
     { id: 'card_line', type: 'text', label: 'Line on the drawn card', help: 'Leave empty for no line.' },
     {
       id: 'points', type: 'list', label: 'Points', help: 'For example, how it arrives and how long it lasts.', max: 4,
@@ -38,7 +40,7 @@ export const styles = `
 & .gc-ring { position: absolute; inset-inline-end: -12%; bottom: -30%; width: 70%; aspect-ratio: 1; border-radius: 50%; border: 1.5px solid color-mix(in srgb, var(--uk-color-on-accent) 30%, transparent); }
 & .gc-ring + .gc-ring { inset-inline-end: -2%; bottom: -18%; width: 46%; }
 & .gc-mark { position: relative; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: var(--uk-font-heading); font-size: clamp(18px, 2.4vw, 26px); letter-spacing: -.01em; }
-& .gc-mark img { max-width: 100%; max-height: 36px; width: auto; height: auto; object-fit: contain; object-position: calc(50% - 50% * var(--uk-dir, 1)) center; filter: brightness(0) invert(1); }
+& .gc-mark img { max-width: 100%; max-height: 36px; width: auto; height: auto; object-fit: contain; object-position: calc(50% - 50% * var(--uk-dir, 1)) center; }
 & .gc-foot { position: relative; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
 & .gc-label { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; opacity: .85; }
 & .gc-amount { font-family: var(--uk-font-heading); font-size: clamp(26px, 4vw, 40px); line-height: 1; }
@@ -53,14 +55,14 @@ export const styles = `
 
 type Point = { icon?: string; text?: string };
 type Props = {
-  t: Translate; site?: SiteInfo; eyebrow?: string; heading?: string; intro?: string; product?: ProductData | null; products?: ProductList | null; card_line?: string;
+  t: Translate; site?: SiteInfo; eyebrow?: string; heading?: string; intro?: string; product?: ProductData | null; products?: ProductList | null; card_logo?: string; card_line?: string;
   points?: Point[]; tone?: string; background_colour?: string; text_colour?: string; accent_colour?: string;
 };
 
 const ICONS = ['mail', 'gift', 'clock', 'heart', 'check', 'sparkle'] as const;
 const iconOf = (v: unknown) => ((ICONS as readonly string[]).includes(v as string) ? (v as (typeof ICONS)[number]) : 'check');
 
-export default function GiftCards({ t, site, eyebrow, heading, intro, product, products, card_line, points = [], tone = 'page', ...colours }: Props) {
+export default function GiftCards({ t, site, eyebrow, heading, intro, product, products, card_logo, card_line, points = [], tone = 'page', ...colours }: Props) {
   const picked = product && typeof product === 'object' && typeof product.id === 'string' ? product : null;
   // a real gift card the list holds beats the editor's labeled sample for an unpicked card
   const found = (products?.items ?? []).find((p) => p && p.type === 'giftcard' && !p.sample) ?? null;
@@ -84,7 +86,7 @@ export default function GiftCards({ t, site, eyebrow, heading, intro, product, p
             <span className="gc-back" />
             <div className="gc-card">
               <span className="gc-ring" /><span className="gc-ring" />
-              <span className="gc-mark">{logo ? <img src={logo.url} alt="" style={{ display: 'block' }} /> : site?.store.name}</span>
+              <span className="gc-mark">{logo ? <img src={logo.url} alt="" style={{ display: 'block', filter: card_logo === 'own_colors' ? undefined : 'var(--uk-logo-on-accent, brightness(0) invert(1))' }} /> : site?.store.name}</span>
               <span className="gc-foot">
                 <span style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 4, minWidth: 0, overflowWrap: 'anywhere' }}>
                   <span className="gc-label">{t('gift.card')}</span>
