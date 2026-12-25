@@ -33,10 +33,10 @@ export const schema = {
 
 export const styles = `
 & .gc-stage { position: relative; width: 100%; max-width: 460px; margin: 0 auto; padding: 6% 4% 10%; }
-& .gc-card { position: relative; aspect-ratio: 1.586; display: flex; flex-direction: column; justify-content: space-between; padding: 7% 8%; border-radius: 22px; overflow: hidden; color: var(--uk-color-on-accent); background: radial-gradient(120% 90% at 85% 10%, color-mix(in srgb, var(--uk-color-on-accent) 22%, transparent) 0, transparent 55%), radial-gradient(70% 70% at 0% 110%, color-mix(in srgb, var(--uk-color-accent-soft) 45%, transparent) 0, transparent 60%), linear-gradient(140deg, var(--uk-color-accent) 0%, var(--uk-color-accent-strong) 100%); box-shadow: 0 30px 60px color-mix(in srgb, var(--uk-color-ink) 22%, transparent); transform: rotate(-4deg); }
-& .gc-back { position: absolute; inset: 14% 0 4% 10%; border-radius: 22px; background: var(--uk-color-accent-soft); box-shadow: inset 0 0 0 1px var(--uk-color-line); transform: rotate(5deg); }
-& .gc-ring { position: absolute; right: -12%; bottom: -30%; width: 70%; aspect-ratio: 1; border-radius: 50%; border: 1.5px solid color-mix(in srgb, var(--uk-color-on-accent) 30%, transparent); }
-& .gc-ring + .gc-ring { right: -2%; bottom: -18%; width: 46%; }
+& .gc-card { position: relative; aspect-ratio: 1.586; display: flex; flex-direction: column; justify-content: space-between; padding: 7% 8%; border-radius: 22px; overflow: hidden; color: var(--uk-color-on-accent); background: radial-gradient(120% 90% at calc(50% + 35% * var(--uk-dir, 1)) 10%, color-mix(in srgb, var(--uk-color-on-accent) 22%, transparent) 0, transparent 55%), radial-gradient(70% 70% at calc(50% - 50% * var(--uk-dir, 1)) 110%, color-mix(in srgb, var(--uk-color-accent-soft) 45%, transparent) 0, transparent 60%), linear-gradient(calc(140deg * var(--uk-dir, 1)), var(--uk-color-accent) 0%, var(--uk-color-accent-strong) 100%); box-shadow: 0 30px 60px color-mix(in srgb, var(--uk-color-ink) 22%, transparent); transform: rotate(calc(-4deg * var(--uk-dir, 1))); }
+& .gc-back { position: absolute; inset-block: 14% 4%; inset-inline: 10% 0; border-radius: 22px; background: var(--uk-color-accent-soft); box-shadow: inset 0 0 0 1px var(--uk-color-line); transform: rotate(calc(5deg * var(--uk-dir, 1))); }
+& .gc-ring { position: absolute; inset-inline-end: -12%; bottom: -30%; width: 70%; aspect-ratio: 1; border-radius: 50%; border: 1.5px solid color-mix(in srgb, var(--uk-color-on-accent) 30%, transparent); }
+& .gc-ring + .gc-ring { inset-inline-end: -2%; bottom: -18%; width: 46%; }
 & .gc-mark { position: relative; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: var(--uk-font-heading); font-size: clamp(18px, 2.4vw, 26px); letter-spacing: -.01em; }
 & .gc-mark img { max-height: 36px; width: auto; filter: brightness(0) invert(1); }
 & .gc-foot { position: relative; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
@@ -47,7 +47,7 @@ export const styles = `
 & .gc-points li { display: flex; align-items: center; gap: 10px; }
 @media (prefers-reduced-motion: no-preference) {
   & .gc-card { transition: transform .8s cubic-bezier(.2, .7, .2, 1); }
-  & .gc-stage:hover .gc-card { transform: rotate(-1deg) translateY(-6px); }
+  & .gc-stage:hover .gc-card { transform: rotate(calc(-1deg * var(--uk-dir, 1))) translateY(-6px); }
 }
 `;
 

@@ -84,7 +84,7 @@ export default function BookingEmbed({
         {link.external ? <a className="uk-button uk-button--primary" href={link.external}>{external_label}</a> : null}
         {link.phone ? (
           <a className={link.external ? 'uk-button uk-button--secondary' : 'uk-button uk-button--primary'} href={link.phone} aria-label={t('booking.call_named', { phone: store?.support_phone ?? '' }) || undefined}>
-            <Icon name="phone" size={18} />{store?.support_phone}
+            <Icon name="phone" size={18} /><bdi>{store?.support_phone}</bdi>
           </a>
         ) : null}
         {link.email ? <a className="uk-button uk-button--secondary" href={link.email}><Icon name="mail" size={18} />{t('common.email')}</a> : null}
@@ -99,7 +99,7 @@ export default function BookingEmbed({
           {side ? <div>
             {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
             {heading ? <Heading level={2}>{heading}</Heading> : null}
-            {item ? <p style={{ margin: '0 0 var(--uk-space-3)', fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-heading-sm)', color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>{item.name}</p> : null}
+            {item ? <p style={{ margin: '0 0 var(--uk-space-3)', overflowWrap: 'anywhere', fontFamily: 'var(--uk-font-heading)', fontSize: 'var(--uk-heading-sm)', color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}>{item.name}</p> : null}
             {intro ? <p className="uk-text uk-text--md uk-text--muted" style={{ margin: 0 }}>{intro}</p> : null}
             {notes.length ? (
               <ul className="be-points">

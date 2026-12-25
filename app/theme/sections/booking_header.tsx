@@ -42,7 +42,6 @@ export const styles = `
 }
 @media (max-width: 900px) {
   & .bh-top { display: none; }
-  & .bh-account { display: none; }
   & .bh-book--wide { display: none; }
   & .bh-book { min-height: 38px; padding: 0 14px; font-size: 14px; }
 }
@@ -94,7 +93,7 @@ export default function BookingHeader({ t, menu, layout = 'left', top_line, show
   const logoLink = mark || name ? (
     <a className="bh-logo" href="/" style={{ maxWidth: mark ? room : 260 }}>
       {mark ? (
-        <img src={mark.src} alt={mark.alt} width={mark.w} height={mark.h} style={{ display: 'block', width: mark.w ?? 'auto', height: mark.w || width ? 'auto' : 44, maxWidth: !mark.w && width ? `min(${width}px, 100%)` : '100%', maxHeight: 'min(64px, 12vw)', aspectRatio: mark.w ? `${mark.w} / ${mark.h}` : undefined, objectFit: 'contain', objectPosition: centered ? 'center' : 'left center', margin: centered ? '0 auto' : undefined }} />
+        <img src={mark.src} alt={mark.alt} width={mark.w} height={mark.h} style={{ display: 'block', width: mark.w ?? 'auto', height: mark.w || width ? 'auto' : 44, maxWidth: !mark.w && width ? `min(${width}px, 100%)` : '100%', maxHeight: 'min(64px, 12vw)', aspectRatio: mark.w ? `${mark.w} / ${mark.h}` : undefined, objectFit: 'contain', objectPosition: centered ? 'center' : 'calc(50% - 50% * var(--uk-dir, 1)) center', margin: centered ? '0 auto' : undefined }} />
       ) : name}
     </a>
   ) : null;
@@ -106,7 +105,7 @@ export default function BookingHeader({ t, menu, layout = 'left', top_line, show
       </form>
       {account ? <a className="bh-icon bh-account" href="/account" aria-label={t('account.title') || 'Account'}><Icon name="user" size={20} /></a> : null}
       <CartLink label={t('cart.title')} />
-      {link.book && bookText ? <a className={book_on_phones === 'show' ? 'uk-button uk-button--primary bh-book' : 'uk-button uk-button--primary bh-book bh-book--wide'} href={link.book} style={{ marginLeft: 8 }}>{bookText}</a> : null}
+      {link.book && bookText ? <a className={book_on_phones === 'show' ? 'uk-button uk-button--primary bh-book' : 'uk-button uk-button--primary bh-book bh-book--wide'} href={link.book} style={{ marginInlineStart: 8 }}>{bookText}</a> : null}
     </div>
   );
   return (
@@ -117,7 +116,7 @@ export default function BookingHeader({ t, menu, layout = 'left', top_line, show
             <Container>
               <div style={{ display: 'flex', alignItems: 'center', justifyContent: 'space-between', gap: 16, minHeight: 36 }}>
                 <span style={{ display: 'inline-flex', alignItems: 'center', gap: 8 }}>{top_line ? <><Icon name="clock" size={14} />{top_line}</> : null}</span>
-                {phone && link.phone ? <a href={link.phone} style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}><Icon name="phone" size={14} />{phone}</a> : null}
+                {phone && link.phone ? <a href={link.phone} style={{ display: 'inline-flex', alignItems: 'center', gap: 6 }}><Icon name="phone" size={14} /><bdi>{phone}</bdi></a> : null}
               </div>
             </Container>
           </div>
@@ -134,7 +133,7 @@ export default function BookingHeader({ t, menu, layout = 'left', top_line, show
               <div className={fold || undefined} style={{ display: 'flex', alignItems: 'center', gap: 'clamp(8px, 3vw, 40px)', minHeight: 80 }}>
                 {logoLink}
                 {nav}
-                <div style={{ marginLeft: 'auto' }}>{actions}</div>
+                <div style={{ marginInlineStart: 'auto' }}>{actions}</div>
               </div>
             )}
           </Container>

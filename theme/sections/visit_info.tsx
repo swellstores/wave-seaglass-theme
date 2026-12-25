@@ -78,7 +78,7 @@ function Place({ t, loc, labelled }: { t: Translate; loc: Location; labelled: bo
       {address.length ? (
         <div>
           <p className="vi-label">{t('contact.address')}</p>
-          <address style={{ fontStyle: 'normal', fontSize: 'var(--uk-text-sm)', lineHeight: 1.6 }}>{address.map((a, i) => <span key={i} style={{ display: 'block' }}>{a}</span>)}</address>
+          <address style={{ fontStyle: 'normal', fontSize: 'var(--uk-text-sm)', lineHeight: 1.6 }}>{address.map((a, i) => <span key={i} style={{ display: 'block' }}><bdi>{a}</bdi></span>)}</address>
           {link.map ? (
             <a className="vi-link" href={link.map} target="_blank" rel="noopener" style={{ marginTop: 8 }} aria-label={loc.name ? t('visit.directions_to', { name: loc.name }) || undefined : undefined}>
               <Icon name="pin" size={16} />{t('visit.directions')}
@@ -94,7 +94,7 @@ function Place({ t, loc, labelled }: { t: Translate; loc: Location; labelled: bo
       ) : null}
       {link.phone || loc.note ? (
         <div style={{ display: 'grid', gap: 4, fontSize: 'var(--uk-text-sm)' }}>
-          {link.phone ? <a className="vi-link" href={link.phone}><Icon name="phone" size={16} />{loc.phone}</a> : null}
+          {link.phone ? <a className="vi-link" href={link.phone}><Icon name="phone" size={16} /><bdi>{loc.phone}</bdi></a> : null}
           {loc.note ? <span style={{ color: 'var(--uk-color-text-muted)' }}>{loc.note}</span> : null}
         </div>
       ) : null}
@@ -112,8 +112,8 @@ export default function VisitInfo({ t, site, eyebrow, heading, intro, locations 
   const contactBlock = contact.email || contact.phone || (link.book && t('booking.book')) ? (
     <div style={{ display: 'grid', gap: 'var(--uk-space-3)', alignContent: 'start' }}>
       {contact.email || contact.phone ? <p className="vi-label">{t('visit.contact')}</p> : null}
-      {contact.phone ? <a className="vi-link" href={contact.phone}><Icon name="phone" size={16} />{store?.support_phone}</a> : null}
-      {contact.email ? <a className="vi-link" href={contact.email}><Icon name="mail" size={16} />{store?.support_email}</a> : null}
+      {contact.phone ? <a className="vi-link" href={contact.phone}><Icon name="phone" size={16} /><bdi>{store?.support_phone}</bdi></a> : null}
+      {contact.email ? <a className="vi-link" href={contact.email}><Icon name="mail" size={16} /><bdi>{store?.support_email}</bdi></a> : null}
       {link.book && t('booking.book') ? <a className="uk-button uk-button--primary" href={link.book} style={{ justifySelf: 'start', marginTop: 'var(--uk-space-2)' }}>{t('booking.book')}</a> : null}
     </div>
   ) : null;

@@ -46,6 +46,10 @@ export const styles = `
 & .tm-list { display: grid; grid-template-columns: minmax(0, 1fr); column-gap: 64px; margin: 0; padding: 0; list-style: none; border-top: 1px solid var(--uk-color-line); }
 @container (min-width: 760px) { & .tm-list--two { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } }
 & .tm-row { position: relative; padding: var(--uk-space-4) 0; border-bottom: 1px solid var(--uk-color-line); }
+& .tm-line { display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px var(--uk-space-3); }
+& .tm-line > .tm-name { flex: 1000 1 7em; max-width: max-content; min-width: 0; overflow-wrap: anywhere; }
+& .tm-end { display: flex; flex: 1 0 auto; align-items: baseline; gap: var(--uk-space-3); max-width: 100%; }
+& .tm-price { flex: 0 1 auto; min-width: 0; font-weight: 600; color: var(--uk-color-ink); }
 & .tm-name a { color: inherit; text-decoration: none; }
 & .tm-name a::after { content: ""; position: absolute; inset: 0; }
 & .tm-name a:focus-visible { outline: none; }
@@ -196,15 +200,17 @@ export default function TreatmentMenu({
         const line = show_description !== 'hide' ? p.summary : '';
         return (
           <li key={p.id} className="tm-row">
-            <div style={{ display: 'flex', alignItems: 'baseline', gap: 'var(--uk-space-3)' }}>
+            <div className="tm-line">
               <ItemTitle level={level} className="tm-name"><a href={p.url}>{p.name}</a></ItemTitle>
-              <span className="tm-leader" aria-hidden="true" />
-              <span style={{ flex: 'none', fontWeight: 600, color: 'var(--uk-color-ink)' }}><PriceText t={t} p={p} /></span>
+              <span className="tm-end">
+                <span className="tm-leader" aria-hidden="true" />
+                <span className="tm-price"><PriceText t={t} p={p} /></span>
+              </span>
             </div>
             <CardRating rating={p.rating} label={(average, count) => t('product.rated', { average, count })} />
             {time || line ? (
               <p style={{ margin: 'var(--uk-space-1) 0 0', fontSize: 'var(--uk-text-sm)', lineHeight: 1.55, color: 'var(--uk-color-text-muted)' }}>
-                {time ? <span style={{ marginRight: 12, fontWeight: 600, color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}><Duration t={t} time={time} /></span> : null}
+                {time ? <span style={{ marginInlineEnd: 12, fontWeight: 600, color: 'var(--uk-color-accent-text, var(--uk-color-accent))' }}><Duration t={t} time={time} /></span> : null}
                 {line ? <span style={{ display: '-webkit-box', WebkitLineClamp: 2, WebkitBoxOrient: 'vertical', overflow: 'hidden' }}>{line}</span> : null}
               </p>
             ) : null}

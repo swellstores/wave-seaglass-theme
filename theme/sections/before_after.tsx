@@ -37,8 +37,8 @@ export const styles = `
 & .ba-frame { position: relative; display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 3px; overflow: hidden; border-radius: var(--uk-radius-image, var(--uk-radius-lg)); background: var(--uk-color-bg); }
 & .ba-frame .uk-media { border-radius: 0; }
 & .ba-tag { position: absolute; bottom: 12px; padding: 5px 12px; border-radius: var(--uk-radius-pill); background: color-mix(in srgb, var(--uk-color-bg) 88%, transparent); font-size: 12px; font-weight: 700; letter-spacing: .08em; text-transform: uppercase; color: var(--uk-color-heading); }
-& .ba-tag--before { left: 12px; }
-& .ba-tag--after { right: 12px; }
+& .ba-tag--before { inset-inline-start: 12px; }
+& .ba-tag--after { inset-inline-end: 12px; }
 & .ba-caption { margin: var(--uk-space-3) 0 0; font-family: var(--uk-font-heading); font-size: var(--uk-heading-sm); text-align: center; color: var(--uk-color-heading); }
 `;
 

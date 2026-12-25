@@ -17,14 +17,14 @@ export const schema = {
 } as const;
 
 export const styles = `
-& .bb { left: 0; right: 0; bottom: 0; z-index: 40; display: flex; gap: var(--uk-space-2); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--uk-color-bg); border-top: 1px solid var(--uk-color-line); box-shadow: 0 -10px 28px color-mix(in srgb, var(--uk-color-ink) 9%, transparent); }
+& .bb { inset-inline: 0; bottom: 0; z-index: 40; display: flex; gap: var(--uk-space-2); padding: 10px 16px calc(10px + env(safe-area-inset-bottom)); background: var(--uk-color-bg); border-top: 1px solid var(--uk-color-line); box-shadow: 0 -10px 28px color-mix(in srgb, var(--uk-color-ink) 9%, transparent); }
 & .bb-room { height: calc(70px + env(safe-area-inset-bottom)); }
 & .bb .uk-button { min-height: 48px; padding: 0 16px; }
 & .bb-book { flex: 1 1 auto; }
 & .bb-side { flex: 0 1 auto; }
 @media (min-width: 901px) {
   & .bb-room { display: none; }
-  & .bb { left: auto; right: 24px; bottom: 24px; padding: 0; background: transparent; border: 0; box-shadow: none; }
+  & .bb { inset-inline: auto 24px; bottom: 24px; padding: 0; background: transparent; border: 0; box-shadow: none; }
   & .bb-side { display: none; }
   & .bb-book { box-shadow: 0 10px 30px color-mix(in srgb, var(--uk-color-ink) 22%, transparent); }
   & .bb--narrow-only { display: none; }
