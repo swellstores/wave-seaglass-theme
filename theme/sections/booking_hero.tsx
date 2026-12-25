@@ -30,7 +30,7 @@ export const schema = {
 } as const;
 
 export const styles = `
-& .bhero-title { margin: 0 0 var(--uk-space-4); font-family: var(--uk-font-heading); font-weight: 400; font-size: var(--uk-heading-display); line-height: 1.02; letter-spacing: -.02em; color: var(--uk-color-heading); text-wrap: balance; }
+& .bhero-title { margin: 0 0 var(--uk-space-4); overflow-wrap: anywhere; font-family: var(--uk-font-heading); font-weight: 400; font-size: var(--uk-heading-display); line-height: 1.02; letter-spacing: -.02em; color: var(--uk-color-heading); text-wrap: balance; }
 & .bhero-arch { aspect-ratio: 4 / 5; border-radius: 999px 999px var(--uk-radius-lg) var(--uk-radius-lg); }
 & .bhero-round { aspect-ratio: 4 / 5; border-radius: var(--uk-radius-image, var(--uk-radius-lg)); }
 & .bhero-details { display: inline-flex; align-items: center; gap: 8px; margin: var(--uk-space-5) 0 0; font-size: var(--uk-text-sm); color: var(--uk-color-text-muted); }
@@ -121,7 +121,7 @@ export default function BookingHero({
     const minHeight = height === 'screen' ? 'min(100svh, 980px)' : height === 'medium' ? 'clamp(420px, 60vh, 620px)' : 'clamp(520px, 82vh, 820px)';
     return (
       <section className="bhero-overlay" style={{ position: 'relative', display: 'grid', alignItems: 'center', minHeight, padding: 'var(--uk-section-lg) 0', overflow: 'hidden', color: '#ffffff', ...sectionColours(colours) }}>
-        <div className="bhero-media" style={{ position: 'absolute', inset: 0 }}>
+        <div className="uk-media bhero-media" style={{ position: 'absolute', inset: 0, borderRadius: 0 }}>
           {photo ? <Image image={photo} sizes="100vw" priority /> : <Cairn />}
           <span style={{ position: 'absolute', inset: 0, background: 'linear-gradient(180deg, rgba(14, 22, 19, .25) 0%, rgba(14, 22, 19, .55) 100%)' }} />
         </div>

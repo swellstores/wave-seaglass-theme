@@ -31,9 +31,9 @@ export const schema = {
 
 export const styles = `
 & .bp-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 260px), 1fr)); gap: var(--uk-space-5); margin: 0; padding: 0; list-style: none; }
-& .bp-card { display: grid; align-content: start; gap: var(--uk-space-2); height: 100%; padding: var(--uk-space-5); border-radius: var(--uk-radius-lg); background: var(--uk-color-surface); box-shadow: inset 0 0 0 1px var(--uk-color-line); }
+& .bp-card { display: grid; grid-template-columns: minmax(0, 1fr); align-content: start; gap: var(--uk-space-2); height: 100%; padding: var(--uk-space-5); border-radius: var(--uk-radius-lg); background: var(--uk-color-surface); box-shadow: inset 0 0 0 1px var(--uk-color-line); }
 & .bp-icon { display: inline-grid; place-items: center; width: 40px; height: 40px; margin-bottom: var(--uk-space-2); border-radius: 50%; background: var(--uk-color-accent-soft); color: var(--uk-color-accent-strong); }
-& .bp-title { margin: 0; font-family: var(--uk-font-heading); font-weight: 400; font-size: var(--uk-heading-sm); line-height: 1.2; color: var(--uk-color-heading); }
+& .bp-title { overflow-wrap: anywhere; margin: 0; font-family: var(--uk-font-heading); font-weight: 400; font-size: var(--uk-heading-sm); line-height: 1.2; color: var(--uk-color-heading); }
 & .bp-text { margin: 0; font-size: var(--uk-text-sm); color: var(--uk-color-text-muted); white-space: pre-line; }
 & .bp-links { display: flex; flex-wrap: wrap; align-items: center; gap: var(--uk-space-2) var(--uk-space-5); margin: 0; padding: 0; list-style: none; font-size: var(--uk-text-sm); }
 & .bp-links a { display: inline-flex; align-items: center; gap: 6px; color: var(--uk-color-ink); text-decoration: underline; text-decoration-color: var(--uk-color-line-strong); text-underline-offset: 4px; }

@@ -40,7 +40,7 @@ export const styles = `
 & .be-points li { display: flex; align-items: flex-start; gap: 12px; font-size: var(--uk-text-sm); color: var(--uk-color-text-muted); }
 & .be-dot { flex: none; display: inline-grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; background: var(--uk-color-accent-soft); color: var(--uk-color-accent-strong); }
 & .be-fallback { display: grid; gap: var(--uk-space-4); justify-items: start; }
-& .be-fallback h3 { margin: 0; font-family: var(--uk-font-heading); font-weight: 400; font-size: var(--uk-heading-md); color: var(--uk-color-heading); }
+& .be-fallback h3 { margin: 0; font-family: var(--uk-font-heading); font-weight: 400; font-size: var(--uk-heading-md); line-height: 1.2; color: var(--uk-color-heading); }
 & .be-ways { display: flex; flex-wrap: wrap; gap: var(--uk-space-3); }
 `;
 

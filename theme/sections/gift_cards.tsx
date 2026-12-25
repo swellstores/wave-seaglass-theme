@@ -38,7 +38,7 @@ export const styles = `
 & .gc-ring { position: absolute; inset-inline-end: -12%; bottom: -30%; width: 70%; aspect-ratio: 1; border-radius: 50%; border: 1.5px solid color-mix(in srgb, var(--uk-color-on-accent) 30%, transparent); }
 & .gc-ring + .gc-ring { inset-inline-end: -2%; bottom: -18%; width: 46%; }
 & .gc-mark { position: relative; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; font-family: var(--uk-font-heading); font-size: clamp(18px, 2.4vw, 26px); letter-spacing: -.01em; }
-& .gc-mark img { max-height: 36px; width: auto; filter: brightness(0) invert(1); }
+& .gc-mark img { max-width: 100%; max-height: 36px; width: auto; height: auto; object-fit: contain; object-position: calc(50% - 50% * var(--uk-dir, 1)) center; filter: brightness(0) invert(1); }
 & .gc-foot { position: relative; display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; }
 & .gc-label { font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase; opacity: .85; }
 & .gc-amount { font-family: var(--uk-font-heading); font-size: clamp(26px, 4vw, 40px); line-height: 1; }
@@ -86,7 +86,7 @@ export default function GiftCards({ t, site, eyebrow, heading, intro, product, p
               <span className="gc-ring" /><span className="gc-ring" />
               <span className="gc-mark">{logo ? <img src={logo.url} alt="" style={{ display: 'block' }} /> : site?.store.name}</span>
               <span className="gc-foot">
-                <span style={{ display: 'grid', gap: 4 }}>
+                <span style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 4, minWidth: 0, overflowWrap: 'anywhere' }}>
                   <span className="gc-label">{t('gift.card')}</span>
                   {card_line ? <span style={{ fontSize: 13, opacity: 0.85 }}>{card_line}</span> : null}
                 </span>
@@ -94,7 +94,7 @@ export default function GiftCards({ t, site, eyebrow, heading, intro, product, p
               </span>
             </div>
           </div>
-          <div style={{ display: 'grid', gap: 'var(--uk-space-5)', alignContent: 'center' }}>
+          <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr)', gap: 'var(--uk-space-5)', alignContent: 'center' }}>
             <div>
               {eyebrow ? <Eyebrow>{eyebrow}</Eyebrow> : null}
               {own ? <h1 className="uk-heading">{heading || card.name}</h1> : heading ? <Heading level={2}>{heading}</Heading> : null}

@@ -34,6 +34,7 @@ export const styles = `
 & .bh-icon:hover { background: var(--uk-color-muted-bg); }
 & .bh-book { min-height: 42px; padding: 0 22px; }
 & .bh-logo { flex: 0 1 auto; min-width: min(96px, 30vw); overflow: hidden; text-overflow: ellipsis; white-space: nowrap; font-family: var(--uk-font-heading); font-size: clamp(22px, 5.4vw, 28px); font-weight: 400; letter-spacing: -.01em; color: var(--uk-color-heading); text-decoration: none; }
+& .bh-centered { grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr); }
 & .bh .uk-nav-link { font-size: var(--uk-text-sm); }
 & .bh .uk-nav-link:hover { color: var(--uk-color-accent-text, var(--uk-color-accent)); }
 @media (prefers-reduced-motion: no-preference) {
@@ -42,6 +43,8 @@ export const styles = `
 }
 @media (max-width: 900px) {
   & .bh-top { display: none; }
+  & .bh-centered { grid-template-columns: minmax(max-content, 1fr) minmax(0, auto) minmax(max-content, 1fr); }
+  & .bh-centered > .bh-logo { min-width: 0; }
   & .bh-book--wide { display: none; }
   & .bh-book { min-height: 38px; padding: 0 14px; font-size: 14px; }
 }
@@ -124,7 +127,7 @@ export default function BookingHeader({ t, menu, layout = 'left', top_line, show
         <header style={{ position: 'relative' }}>
           <Container>
             {centered ? (
-              <div style={{ display: 'grid', gridTemplateColumns: 'minmax(0, 1fr) auto minmax(0, 1fr)', alignItems: 'center', gap: 'clamp(8px, 3vw, 32px)', minHeight: 80 }}>
+              <div className="bh-centered" style={{ display: 'grid', alignItems: 'center', gap: 'clamp(8px, 3vw, 32px)', minHeight: 80 }}>
                 <div className="uk-fold-lg" style={{ display: 'flex', alignItems: 'center', minWidth: 0 }}>{nav}</div>
                 {logoLink}
                 {actions}
