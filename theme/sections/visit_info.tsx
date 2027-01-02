@@ -8,7 +8,7 @@ import { Container, Eyebrow, Heading, Icon, safeUrl, sectionColours, telHref } f
 // Core; then the address comes from Swell and the hours stay here). It is the strip above the footer on every page (a
 // footer group section; templates can't repeat it), so where and when is never more than a scroll away. Nothing without
 // a location or the store's phone or email. Its Book button goes where the theme setting book_href says (none when it is
-// empty).
+// empty, nor on a site with nothing to sell, site.shop false, while it is still the address it starts with).
 export const schema = {
   label: 'Visit and hours',
   fields: [
@@ -106,8 +106,8 @@ export default function VisitInfo({ t, site, eyebrow, heading, intro, locations 
   const places = (Array.isArray(locations) ? locations : []).filter((l) => l && (l.name || l.address || l.hours));
   const store = site?.store;
   const contact = show_contact !== 'hide' ? { email: store?.support_email ? safeUrl(`mailto:${store.support_email}`) : undefined, phone: telHref(store?.support_phone) } : { email: undefined, phone: undefined };
-  const book = site?.theme_settings?.book_href;
-  const link = { book: safeUrl(typeof book === 'string' ? book : '/pages/book') };
+  const set = site?.theme_settings?.book_href, book = typeof set === 'string' ? set : '/pages/book';
+  const link = { book: site?.shop !== false || book !== '/pages/book' ? safeUrl(book) : undefined };
   if (!places.length && !contact.email && !contact.phone) return null;
   const contactBlock = contact.email || contact.phone || (link.book && t('booking.book')) ? (
     <div style={{ display: 'grid', gap: 'var(--uk-space-3)', alignContent: 'start' }}>

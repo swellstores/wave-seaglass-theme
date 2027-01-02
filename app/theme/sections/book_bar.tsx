@@ -5,8 +5,9 @@ import type { SiteInfo, Translate } from 'ui-kit';
 // its settings), Directions (the merchant's map link) and Book (to the theme setting book_href); on wide screens nothing
 // by default (the sticky header's Book button is in view there), or one floating Book button at the bottom right. None of the leading spa themes has
 // one, and most of their visitors are on phones. It keeps room for itself at the end of the page on phones, so it never
-// covers the footer's last line, and it stays off the booking page itself. Put it in the footer group so every page
-// has it.
+// covers the footer's last line, and it stays off the booking page itself. On a site with nothing to sell (site.shop false)
+// Book shows only once book_href is the merchant's own: the address it starts with is a page such a site may not have, and
+// its header has the site's own button. Put it in the footer group so every page has it.
 export const schema = {
   label: 'Booking bar',
   fields: [
@@ -22,6 +23,7 @@ export const styles = `
 & .bb .uk-button { min-height: 48px; padding: 0 16px; }
 & .bb-book { flex: 1 1 auto; }
 & .bb-side { flex: 0 1 auto; }
+& .bb--sides .bb-side { flex: 1 1 0; }
 @media (min-width: 901px) {
   & .bb-room { display: none; }
   & .bb { inset-inline: auto 24px; bottom: 24px; padding: 0; background: transparent; border: 0; box-shadow: none; }
@@ -40,8 +42,9 @@ type Props = { t: Translate; site?: SiteInfo; show_call?: string; directions_hre
 export default function BookBar({ t, site, show_call = 'show', directions_href, wide = 'hide' }: Props) {
   const phone = show_call !== 'hide' ? site?.store.support_phone ?? null : null;
   // where Book goes: the theme's setting (its default without theme settings in the site data)
-  const book = site?.theme_settings?.book_href;
-  const link = { book: safeUrl(typeof book === 'string' ? book : '/pages/book'), call: telHref(phone), map: safeUrl(directions_href) };
+  const set = site?.theme_settings?.book_href, book = typeof set === 'string' ? set : '/pages/book';
+  const own = site?.shop !== false || book !== '/pages/book';
+  const link = { book: own ? safeUrl(book) : undefined, call: telHref(phone), map: safeUrl(directions_href) };
   const bookText = t('booking.book');
   // not on the booking page itself
   if (link.book && site?.page.path && link.book.split(/[?#]/)[0] === site.page.path) return null;
@@ -49,7 +52,7 @@ export default function BookBar({ t, site, show_call = 'show', directions_href, 
   return (
     <>
       <div className="bb-room" aria-hidden="true" />
-      <nav className={wide === 'hide' ? 'bb bb--narrow-only' : 'bb'} aria-label={t('booking.bar') || undefined} style={{ position: 'fixed' }}>
+      <nav className={!own ? 'bb bb--narrow-only bb--sides' : wide === 'hide' ? 'bb bb--narrow-only' : 'bb'} aria-label={(own && t('booking.bar')) || undefined} style={{ position: 'fixed' }}>
         {link.call ? (
           <a className="uk-button uk-button--secondary bb-side" href={link.call} aria-label={t('booking.call_named', { phone: phone ?? '' }) || undefined}>
             <Icon name="phone" size={18} />{t('booking.call')}
